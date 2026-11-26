@@ -1,0 +1,481 @@
+{
+  "protocol": "FRR 10.4.1 public base, eBGP two nodes, runtime bgpd, warm bench",
+  "image": "quay.io/frrouting/frr:10.4.1",
+  "image_id": "sha256:f8c6e1e9b0a442bb66bdd3d0cced76129a6dbff6cf510928969581c7b065ec12",
+  "records": [
+    {
+      "round": 1,
+      "position": 1,
+      "platform": "clab",
+      "log": "dados/01_clab.log",
+      "deploy_s": 0.680239,
+      "functional_s": 6.592813
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "platform": "kne",
+      "log": "dados/01_kne.log",
+      "deploy_s": 1.654094,
+      "functional_s": 8.322696
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "platform": "netlab",
+      "log": "dados/01_netlab.log",
+      "deploy_s": 2.832111,
+      "functional_s": 9.603414
+    },
+    {
+      "round": 1,
+      "position": 4,
+      "platform": "c9s",
+      "log": "dados/01_c9s.log",
+      "deploy_s": 0.077456,
+      "functional_s": 19.30862
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "platform": "kne",
+      "log": "dados/02_kne.log",
+      "deploy_s": 2.198757,
+      "functional_s": 8.854767
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "platform": "netlab",
+      "log": "dados/02_netlab.log",
+      "deploy_s": 2.573867,
+      "functional_s": 8.814614
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "platform": "c9s",
+      "log": "dados/02_c9s.log",
+      "deploy_s": 0.079648,
+      "functional_s": 19.630936
+    },
+    {
+      "round": 2,
+      "position": 4,
+      "platform": "clab",
+      "log": "dados/02_clab.log",
+      "deploy_s": 0.951399,
+      "functional_s": 7.219707
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "platform": "netlab",
+      "log": "dados/03_netlab.log",
+      "deploy_s": 2.657448,
+      "functional_s": 9.831153
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "platform": "c9s",
+      "log": "dados/03_c9s.log",
+      "deploy_s": 0.07449,
+      "functional_s": 18.948515
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "platform": "clab",
+      "log": "dados/03_clab.log",
+      "deploy_s": 0.956848,
+      "functional_s": 7.477905
+    },
+    {
+      "round": 3,
+      "position": 4,
+      "platform": "kne",
+      "log": "dados/03_kne.log",
+      "deploy_s": 1.65703,
+      "functional_s": 8.324551
+    },
+    {
+      "round": 4,
+      "position": 1,
+      "platform": "c9s",
+      "log": "dados/04_c9s.log",
+      "deploy_s": 0.072117,
+      "functional_s": 19.183355
+    },
+    {
+      "round": 4,
+      "position": 2,
+      "platform": "clab",
+      "log": "dados/04_clab.log",
+      "deploy_s": 0.86266,
+      "functional_s": 7.401511
+    },
+    {
+      "round": 4,
+      "position": 3,
+      "platform": "kne",
+      "log": "dados/04_kne.log",
+      "deploy_s": 1.671397,
+      "functional_s": 8.346711
+    },
+    {
+      "round": 4,
+      "position": 4,
+      "platform": "netlab",
+      "log": "dados/04_netlab.log",
+      "deploy_s": 2.529786,
+      "functional_s": 8.721755
+    },
+    {
+      "round": 5,
+      "position": 1,
+      "platform": "clab",
+      "log": "dados/05_clab.log",
+      "deploy_s": 0.727191,
+      "functional_s": 6.948221
+    },
+    {
+      "round": 5,
+      "position": 2,
+      "platform": "kne",
+      "log": "dados/05_kne.log",
+      "deploy_s": 1.704975,
+      "functional_s": 8.402701
+    },
+    {
+      "round": 5,
+      "position": 3,
+      "platform": "netlab",
+      "log": "dados/05_netlab.log",
+      "deploy_s": 2.531984,
+      "functional_s": 8.707598
+    },
+    {
+      "round": 5,
+      "position": 4,
+      "platform": "c9s",
+      "log": "dados/05_c9s.log",
+      "deploy_s": 0.07207,
+      "functional_s": 19.048166
+    },
+    {
+      "round": 6,
+      "position": 1,
+      "platform": "kne",
+      "log": "dados/06_kne.log",
+      "deploy_s": 2.180654,
+      "functional_s": 8.833151
+    },
+    {
+      "round": 6,
+      "position": 2,
+      "platform": "netlab",
+      "log": "dados/06_netlab.log",
+      "deploy_s": 2.526429,
+      "functional_s": 8.4956
+    },
+    {
+      "round": 6,
+      "position": 3,
+      "platform": "c9s",
+      "log": "dados/06_c9s.log",
+      "deploy_s": 0.07543,
+      "functional_s": 19.186982
+    },
+    {
+      "round": 6,
+      "position": 4,
+      "platform": "clab",
+      "log": "dados/06_clab.log",
+      "deploy_s": 0.998682,
+      "functional_s": 7.604856
+    },
+    {
+      "round": 7,
+      "position": 1,
+      "platform": "netlab",
+      "log": "dados/07_netlab.log",
+      "deploy_s": 2.520263,
+      "functional_s": 9.618466
+    },
+    {
+      "round": 7,
+      "position": 2,
+      "platform": "c9s",
+      "log": "dados/07_c9s.log",
+      "deploy_s": 0.078644,
+      "functional_s": 19.246274
+    },
+    {
+      "round": 7,
+      "position": 3,
+      "platform": "clab",
+      "log": "dados/07_clab.log",
+      "deploy_s": 1.029334,
+      "functional_s": 7.279083
+    },
+    {
+      "round": 7,
+      "position": 4,
+      "platform": "kne",
+      "log": "dados/07_kne.log",
+      "deploy_s": 2.164381,
+      "functional_s": 8.886509
+    },
+    {
+      "round": 8,
+      "position": 1,
+      "platform": "c9s",
+      "log": "dados/08_c9s.log",
+      "deploy_s": 0.074877,
+      "functional_s": 19.03746
+    },
+    {
+      "round": 8,
+      "position": 2,
+      "platform": "clab",
+      "log": "dados/08_clab.log",
+      "deploy_s": 0.854317,
+      "functional_s": 7.109334
+    },
+    {
+      "round": 8,
+      "position": 3,
+      "platform": "kne",
+      "log": "dados/08_kne.log",
+      "deploy_s": 1.661378,
+      "functional_s": 8.360579
+    },
+    {
+      "round": 8,
+      "position": 4,
+      "platform": "netlab",
+      "log": "dados/08_netlab.log",
+      "deploy_s": 2.58933,
+      "functional_s": 8.858612
+    },
+    {
+      "round": 9,
+      "position": 1,
+      "platform": "clab",
+      "log": "dados/09_clab.log",
+      "deploy_s": 0.837745,
+      "functional_s": 7.321555
+    },
+    {
+      "round": 9,
+      "position": 2,
+      "platform": "kne",
+      "log": "dados/09_kne.log",
+      "deploy_s": 1.666414,
+      "functional_s": 8.353536
+    },
+    {
+      "round": 9,
+      "position": 3,
+      "platform": "netlab",
+      "log": "dados/09_netlab.log",
+      "deploy_s": 2.856047,
+      "functional_s": 9.412083
+    },
+    {
+      "round": 9,
+      "position": 4,
+      "platform": "c9s",
+      "log": "dados/09_c9s.log",
+      "deploy_s": 0.07414,
+      "functional_s": 18.917469
+    },
+    {
+      "round": 10,
+      "position": 1,
+      "platform": "kne",
+      "log": "dados/10_kne.log",
+      "deploy_s": 2.189248,
+      "functional_s": 8.918169
+    },
+    {
+      "round": 10,
+      "position": 2,
+      "platform": "netlab",
+      "log": "dados/10_netlab.log",
+      "deploy_s": 2.777853,
+      "functional_s": 9.333163
+    },
+    {
+      "round": 10,
+      "position": 3,
+      "platform": "c9s",
+      "log": "dados/10_c9s.log",
+      "deploy_s": 0.07553,
+      "functional_s": 19.259978
+    },
+    {
+      "round": 10,
+      "position": 4,
+      "platform": "clab",
+      "log": "dados/10_clab.log",
+      "deploy_s": 0.831878,
+      "functional_s": 7.437856
+    },
+    {
+      "round": 11,
+      "position": 1,
+      "platform": "netlab",
+      "log": "dados/11_netlab.log",
+      "deploy_s": 2.508923,
+      "functional_s": 8.689098
+    },
+    {
+      "round": 11,
+      "position": 2,
+      "platform": "c9s",
+      "log": "dados/11_c9s.log",
+      "deploy_s": 0.078607,
+      "functional_s": 19.115604
+    },
+    {
+      "round": 11,
+      "position": 3,
+      "platform": "clab",
+      "log": "dados/11_clab.log",
+      "deploy_s": 0.855157,
+      "functional_s": 7.147503
+    },
+    {
+      "round": 11,
+      "position": 4,
+      "platform": "kne",
+      "log": "dados/11_kne.log",
+      "deploy_s": 1.838309,
+      "functional_s": 8.561836
+    },
+    {
+      "round": 12,
+      "position": 1,
+      "platform": "c9s",
+      "log": "dados/12_c9s.log",
+      "deploy_s": 0.073237,
+      "functional_s": 19.139048
+    },
+    {
+      "round": 12,
+      "position": 2,
+      "platform": "clab",
+      "log": "dados/12_clab.log",
+      "deploy_s": 0.832595,
+      "functional_s": 7.117373
+    },
+    {
+      "round": 12,
+      "position": 3,
+      "platform": "kne",
+      "log": "dados/12_kne.log",
+      "deploy_s": 1.664358,
+      "functional_s": 8.358643
+    },
+    {
+      "round": 12,
+      "position": 4,
+      "platform": "netlab",
+      "log": "dados/12_netlab.log",
+      "deploy_s": 2.623369,
+      "functional_s": 8.867154
+    }
+  ],
+  "medians": {
+    "clab": {
+      "n": 12,
+      "deploy_s": 0.854737,
+      "functional_s": 7.249395
+    },
+    "kne": {
+      "n": 12,
+      "deploy_s": 1.688186,
+      "functional_s": 8.38164
+    },
+    "netlab": {
+      "n": 12,
+      "deploy_s": 2.5815985,
+      "functional_s": 8.862883
+    },
+    "c9s": {
+      "n": 12,
+      "deploy_s": 0.0751535,
+      "functional_s": 19.161201499999997
+    }
+  },
+  "paired_functional_minus_clab_s": {
+    "kne": [
+      1.729883,
+      1.63506,
+      0.846646,
+      0.9452,
+      1.45448,
+      1.228295,
+      1.607426,
+      1.251245,
+      1.031981,
+      1.480313,
+      1.414333,
+      1.24127
+    ],
+    "netlab": [
+      3.010601,
+      1.594907,
+      2.353248,
+      1.320244,
+      1.759377,
+      0.890744,
+      2.339383,
+      1.749278,
+      2.090528,
+      1.895307,
+      1.541595,
+      1.749781
+    ],
+    "c9s": [
+      12.715807,
+      12.411229,
+      11.47061,
+      11.781844,
+      12.099945,
+      11.582126,
+      11.967191,
+      11.928126,
+      11.595914,
+      11.822122,
+      11.968101,
+      12.021675
+    ]
+  },
+  "median_paired_functional_minus_clab_s": {
+    "kne": 1.332789,
+    "netlab": 1.754579,
+    "c9s": 11.9476585
+  },
+  "positive_pairs": {
+    "kne": 12,
+    "netlab": 12,
+    "c9s": 12
+  },
+  "leave_one_round_out_median_s": {
+    "kne": [
+      1.251245,
+      1.414333
+    ],
+    "netlab": [
+      1.749781,
+      1.759377
+    ],
+    "c9s": [
+      11.928126,
+      11.967191
+    ]
+  }
+}

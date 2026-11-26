@@ -1,0 +1,700 @@
+{
+  "schema": 1,
+  "expected": {
+    "healthy": [
+      1,
+      1,
+      1
+    ],
+    "peer_as": [
+      0,
+      0,
+      0
+    ],
+    "missing_b": [
+      1,
+      0,
+      0
+    ],
+    "missing_a": [
+      1,
+      1,
+      0
+    ]
+  },
+  "by_fault": {
+    "healthy": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    },
+    "peer_as": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    },
+    "missing_b": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    },
+    "missing_a": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    }
+  },
+  "by_platform": {
+    "clab": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    },
+    "kne": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    },
+    "netlab": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    },
+    "c9s": {
+      "attempts": 8,
+      "correct": 8,
+      "deploy_ok": 8
+    }
+  },
+  "ablations": {
+    "session_only": {
+      "faults_detected": 8,
+      "faults_total": 24,
+      "healthy_blocked": 0,
+      "healthy_total": 8
+    },
+    "session_route": {
+      "faults_detected": 16,
+      "faults_total": 24,
+      "healthy_blocked": 0,
+      "healthy_total": 8
+    },
+    "session_route_ping": {
+      "faults_detected": 24,
+      "faults_total": 24,
+      "healthy_blocked": 0,
+      "healthy_total": 8
+    }
+  },
+  "unexpected": [],
+  "rows": [
+    {
+      "round": 1,
+      "position": 1,
+      "platform": "clab",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 0.741,
+      "functional_s": 6.236,
+      "log": "dados/01_clab_healthy.log"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "platform": "kne",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 2.19,
+      "functional_s": 7.303,
+      "log": "dados/01_kne_healthy.log"
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "platform": "netlab",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 2.874,
+      "functional_s": 8.131,
+      "log": "dados/01_netlab_healthy.log"
+    },
+    {
+      "round": 1,
+      "position": 4,
+      "platform": "c9s",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 0.079,
+      "functional_s": 27.43,
+      "log": "dados/01_c9s_healthy.log"
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "platform": "kne",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 1.677,
+      "functional_s": 15.42,
+      "log": "dados/02_kne_peer_as.log"
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "platform": "netlab",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.593,
+      "functional_s": 15.583,
+      "log": "dados/02_netlab_peer_as.log"
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "platform": "c9s",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.079,
+      "functional_s": 27.397,
+      "log": "dados/02_c9s_peer_as.log"
+    },
+    {
+      "round": 2,
+      "position": 4,
+      "platform": "clab",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.91,
+      "functional_s": 14.302,
+      "log": "dados/02_clab_peer_as.log"
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "platform": "netlab",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.613,
+      "functional_s": 12.145,
+      "log": "dados/03_netlab_missing_b.log"
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "platform": "c9s",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.078,
+      "functional_s": 23.8,
+      "log": "dados/03_c9s_missing_b.log"
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "platform": "clab",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.878,
+      "functional_s": 10.432,
+      "log": "dados/03_clab_missing_b.log"
+    },
+    {
+      "round": 3,
+      "position": 4,
+      "platform": "kne",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 1.661,
+      "functional_s": 11.806,
+      "log": "dados/03_kne_missing_b.log"
+    },
+    {
+      "round": 4,
+      "position": 1,
+      "platform": "c9s",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.078,
+      "functional_s": 19.226,
+      "log": "dados/04_c9s_missing_a.log"
+    },
+    {
+      "round": 4,
+      "position": 2,
+      "platform": "clab",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 1.012,
+      "functional_s": 7.174,
+      "log": "dados/04_clab_missing_a.log"
+    },
+    {
+      "round": 4,
+      "position": 3,
+      "platform": "kne",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.171,
+      "functional_s": 8.227,
+      "log": "dados/04_kne_missing_a.log"
+    },
+    {
+      "round": 4,
+      "position": 4,
+      "platform": "netlab",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.631,
+      "functional_s": 9.174,
+      "log": "dados/04_netlab_missing_a.log"
+    },
+    {
+      "round": 5,
+      "position": 1,
+      "platform": "clab",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.997,
+      "functional_s": 7.479,
+      "log": "dados/05_clab_missing_a.log"
+    },
+    {
+      "round": 5,
+      "position": 2,
+      "platform": "kne",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.16,
+      "functional_s": 8.243,
+      "log": "dados/05_kne_missing_a.log"
+    },
+    {
+      "round": 5,
+      "position": 3,
+      "platform": "netlab",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.489,
+      "functional_s": 8.339,
+      "log": "dados/05_netlab_missing_a.log"
+    },
+    {
+      "round": 5,
+      "position": 4,
+      "platform": "c9s",
+      "fault": "missing_a",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 0,
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.075,
+      "functional_s": 19.11,
+      "log": "dados/05_c9s_missing_a.log"
+    },
+    {
+      "round": 6,
+      "position": 1,
+      "platform": "kne",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.185,
+      "functional_s": 12.345,
+      "log": "dados/06_kne_missing_b.log"
+    },
+    {
+      "round": 6,
+      "position": 2,
+      "platform": "netlab",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.543,
+      "functional_s": 12.44,
+      "log": "dados/06_netlab_missing_b.log"
+    },
+    {
+      "round": 6,
+      "position": 3,
+      "platform": "c9s",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.08,
+      "functional_s": 22.845,
+      "log": "dados/06_c9s_missing_b.log"
+    },
+    {
+      "round": 6,
+      "position": 4,
+      "platform": "clab",
+      "fault": "missing_b",
+      "status": 0,
+      "session": 1,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.933,
+      "functional_s": 10.883,
+      "log": "dados/06_clab_missing_b.log"
+    },
+    {
+      "round": 7,
+      "position": 1,
+      "platform": "netlab",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 2.572,
+      "functional_s": 15.958,
+      "log": "dados/07_netlab_peer_as.log"
+    },
+    {
+      "round": 7,
+      "position": 2,
+      "platform": "c9s",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.078,
+      "functional_s": 27.945,
+      "log": "dados/07_c9s_peer_as.log"
+    },
+    {
+      "round": 7,
+      "position": 3,
+      "platform": "clab",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 0.95,
+      "functional_s": 14.318,
+      "log": "dados/07_clab_peer_as.log"
+    },
+    {
+      "round": 7,
+      "position": 4,
+      "platform": "kne",
+      "fault": "peer_as",
+      "status": 0,
+      "session": 0,
+      "route": 0,
+      "ping": 0,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "correct": true,
+      "deploy_s": 1.664,
+      "functional_s": 15.367,
+      "log": "dados/07_kne_peer_as.log"
+    },
+    {
+      "round": 8,
+      "position": 1,
+      "platform": "c9s",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 0.076,
+      "functional_s": 17.932,
+      "log": "dados/08_c9s_healthy.log"
+    },
+    {
+      "round": 8,
+      "position": 2,
+      "platform": "clab",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 1.024,
+      "functional_s": 6.23,
+      "log": "dados/08_clab_healthy.log"
+    },
+    {
+      "round": 8,
+      "position": 3,
+      "platform": "kne",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 2.178,
+      "functional_s": 7.194,
+      "log": "dados/08_kne_healthy.log"
+    },
+    {
+      "round": 8,
+      "position": 4,
+      "platform": "netlab",
+      "fault": "healthy",
+      "status": 0,
+      "session": 1,
+      "route": 1,
+      "ping": 1,
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "correct": true,
+      "deploy_s": 2.543,
+      "functional_s": 8.023,
+      "log": "dados/08_netlab_healthy.log"
+    }
+  ]
+}

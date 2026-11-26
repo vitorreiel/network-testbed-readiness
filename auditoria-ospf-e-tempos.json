@@ -1,0 +1,443 @@
+{
+  "timing": {
+    "10": {
+      "clab": {
+        "n": 12,
+        "median_s": 7.249395,
+        "range_s": [
+          6.592813,
+          7.604856
+        ],
+        "median_paired_difference_s": 0.0,
+        "paired_range_s": [
+          0.0,
+          0.0
+        ],
+        "positive_pairs": 0
+      },
+      "kne": {
+        "n": 12,
+        "median_s": 8.38164,
+        "range_s": [
+          8.322696,
+          8.918169
+        ],
+        "median_paired_difference_s": 1.3327889999999996,
+        "paired_range_s": [
+          0.8466459999999998,
+          1.729883000000001
+        ],
+        "positive_pairs": 12
+      },
+      "netlab": {
+        "n": 12,
+        "median_s": 8.862883,
+        "range_s": [
+          8.4956,
+          9.831153
+        ],
+        "median_paired_difference_s": 1.754579,
+        "paired_range_s": [
+          0.8907439999999998,
+          3.010601000000001
+        ],
+        "positive_pairs": 12
+      },
+      "c9s": {
+        "n": 12,
+        "median_s": 19.161201499999997,
+        "range_s": [
+          18.917469,
+          19.630936
+        ],
+        "median_paired_difference_s": 11.9476585,
+        "paired_range_s": [
+          11.47061,
+          12.715807000000002
+        ],
+        "positive_pairs": 12
+      }
+    },
+    "16": {
+      "clab": {
+        "n": 12,
+        "median_s": 6.7444685,
+        "range_s": [
+          6.218456,
+          7.767931
+        ],
+        "median_paired_difference_s": 0.0,
+        "paired_range_s": [
+          0.0,
+          0.0
+        ],
+        "positive_pairs": 0
+      },
+      "kne": {
+        "n": 12,
+        "median_s": 8.637350000000001,
+        "range_s": [
+          8.061019,
+          16.985897
+        ],
+        "median_paired_difference_s": 1.997788,
+        "paired_range_s": [
+          1.0359090000000002,
+          9.935456000000002
+        ],
+        "positive_pairs": 12
+      },
+      "netlab": {
+        "n": 12,
+        "median_s": 8.1096655,
+        "range_s": [
+          6.691908,
+          8.950931
+        ],
+        "median_paired_difference_s": 1.4178924999999998,
+        "paired_range_s": [
+          -0.5489170000000003,
+          2.2070930000000004
+        ],
+        "positive_pairs": 11
+      },
+      "c9s": {
+        "n": 12,
+        "median_s": 15.7438885,
+        "range_s": [
+          12.950771,
+          31.942536
+        ],
+        "median_paired_difference_s": 8.904994,
+        "paired_range_s": [
+          6.732315,
+          25.38512
+        ],
+        "positive_pairs": 12
+      }
+    }
+  },
+  "ospf": [
+    {
+      "raw": "01_1_clab_healthy.json",
+      "sha256": "2b893c9327577b434f3ed54256c92f14f91d1568c287bfbd3dcdb42f93f35883",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "01_2_kne_healthy.json",
+      "sha256": "b7b8e218948a236f6e2d111c614dd8d4f131619fe3ab2b69fbe7650aa9d4fbe9",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "01_3_netlab_healthy.json",
+      "sha256": "4a73b8b7ddfa2042f7ac4e027602114515e44f09a6ec52d46a880aedc64cf662",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "01_4_c9s_healthy.json",
+      "sha256": "c5be63b98576f8afb7ad2d5c9c326979590e2462239e61431922c368e21a4f79",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "02_1_kne_withdraw_b.json",
+      "sha256": "6b08f5e2bca129d0380d33a0dad09e09a47cc91c401b2d10307e5ab44a296297",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "02_2_netlab_withdraw_b.json",
+      "sha256": "2b075c826eed38fb586ffa82543eac09f6bcb4f3dc1028000d3bb3518ca88e7e",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "02_3_c9s_withdraw_b.json",
+      "sha256": "8530c7b8e939ce202e8fba189b20000b898ed036e2824ad8d7fbd7d6b79949e8",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "02_4_clab_withdraw_b.json",
+      "sha256": "d0114f50893e1e99039cd23be6ca182dbcfc99381b6cafb9628a1bc60479f894",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "03_1_netlab_withdraw_a.json",
+      "sha256": "9f7334b69791ca8a1464f8ef10fd81fe311155d47d0e9beca9ed0946d8cd86e9",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "03_2_c9s_withdraw_a.json",
+      "sha256": "fae34b18260b55344f11a4257428f685c9f8f08472763a8a58503553d5b9b262",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "03_3_clab_withdraw_a.json",
+      "sha256": "b136f0e283a931e9abba5af91c2ffaeb02ab4469b23f2e00bd717bb3918697dc",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "03_4_kne_withdraw_a.json",
+      "sha256": "6bb96afcce87fb8aad084ba72cfbc1fcac1eb0a49ca6ac2d82203bcdebe102b6",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "04_1_c9s_no_forward_c.json",
+      "sha256": "619273f85804f931f104bd3164371c8f471938502c38949ba7724e8f51b83f86",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "04_2_clab_no_forward_c.json",
+      "sha256": "7811639cf436919ce3f8bfd8efd5ad424b63f918cb6161101a7dd6c93e9c13a7",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "04_3_kne_no_forward_c.json",
+      "sha256": "6b249cb54ede36dd2400dd781014ad215129e74a4c8c8acda67f4ca9bc62c6fd",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "04_4_netlab_no_forward_c.json",
+      "sha256": "f12a8088caae0c016b8f7e31fbfb1ae0dc0b8cfce52582cdf1da51a09a3eb9fd",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "05_1_clab_no_forward_c.json",
+      "sha256": "45c76ff94cb572d3f36ce0c60827eb191fe092f4cbcc1d12d6b21bdab323ba76",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "05_2_kne_no_forward_c.json",
+      "sha256": "34c0a25d8863c7db510449bbe7e2bc1771352d573584a8745f1b56cebb2b3c2f",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "05_3_netlab_no_forward_c.json",
+      "sha256": "1c53aaad1b7b41f77224da6ec07ecbc999faf1d46e14cf25e4087f912cc37acb",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "05_4_c9s_no_forward_c.json",
+      "sha256": "619273f85804f931f104bd3164371c8f471938502c38949ba7724e8f51b83f86",
+      "from_command_outputs": [
+        1,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "06_1_kne_withdraw_a.json",
+      "sha256": "dcf816644648f488b0c70c5ba4b43d2ff8f6ed4fbff5c848366faf9a4bd110c2",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "06_2_netlab_withdraw_a.json",
+      "sha256": "4c86ada0abca1c8663fda97f8bcc75b71abca8dd8eace418003b77128261268d",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "06_3_c9s_withdraw_a.json",
+      "sha256": "fae34b18260b55344f11a4257428f685c9f8f08472763a8a58503553d5b9b262",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "06_4_clab_withdraw_a.json",
+      "sha256": "a0aea9e4a640baeef7d039e8ac2733a9a8903b3ae8850dc79ecb4c2843c33b14",
+      "from_command_outputs": [
+        1,
+        0,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "07_1_netlab_withdraw_b.json",
+      "sha256": "0ff258045db1638b9c70235a4a7e7409f9de4a42afee1644e99599c078ac1a33",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "07_2_c9s_withdraw_b.json",
+      "sha256": "8530c7b8e939ce202e8fba189b20000b898ed036e2824ad8d7fbd7d6b79949e8",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "07_3_clab_withdraw_b.json",
+      "sha256": "9b387c2c3cd5afe926e033f783f8856348b4796db0159a05e7f49e86d2f25698",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "07_4_kne_withdraw_b.json",
+      "sha256": "ba3f784f733f93183689cab5bbb93714a3ab16e9b52524ab5badf525769a34c4",
+      "from_command_outputs": [
+        0,
+        1,
+        0
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "08_1_c9s_healthy.json",
+      "sha256": "43c0994f2d52e5bc20f1454fceb22b754526ed582b35fa8c01444d9d466e2b18",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "08_2_clab_healthy.json",
+      "sha256": "ae8d6274935bd95cbd9400228db91b51af9aa97dce457e402a0e96438e5212ca",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "08_3_kne_healthy.json",
+      "sha256": "87fc397906c8fdded70c81dd25a37006e81da63cfc255d04f409545657980a77",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    },
+    {
+      "raw": "08_4_netlab_healthy.json",
+      "sha256": "9739373444382f50e3e08f33a7b4c7875947e930f2fe642a2ba8d48151788ae3",
+      "from_command_outputs": [
+        1,
+        1,
+        1
+      ],
+      "matches_preserved_record": true
+    }
+  ],
+  "interpretation": "archival reanalysis; clock is wall time, intervals are observed ranges, not confidence intervals"
+}
