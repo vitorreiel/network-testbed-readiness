@@ -1,0 +1,285 @@
+{
+  "block": 11,
+  "position": 3,
+  "flow": "netlab",
+  "before": {
+    "time_utc": "2026-10-15T15:46:21Z",
+    "load": "1.74 1.58 1.10 1/510 1379214\n",
+    "memory": "MemTotal:        4015988 kB\nMemFree:          875024 kB\nMemAvailable:    2097996 kB\nBuffers:           83616 kB\nCached:          1315824 kB\nSwapCached:            0 kB\nActive:           951492 kB\nInactive:        1844668 kB\nActive(anon):     399280 kB\nInactive(anon):  1049268 kB\nActive(file):     552212 kB\nInactive(file):   795400 kB\nUnevictable:         128 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               356 kB\nWriteback:             0 kB\nAnonPages:       1327612 kB\nMapped:           425440 kB\nShmem:             51924 kB\nKReclaimable:     160176 kB\nSlab:             242496 kB\nSReclaimable:     160176 kB\nSUnreclaim:        82320 kB\nKernelStack:        8208 kB\nPageTables:        10912 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     2007992 kB\nCommitted_AS:    4165356 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       20040 kB\nVmallocChunk:          0 kB\nPercpu:             5664 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1046528 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      175976 kB\nDirectMap2M:     4018176 kB\n",
+    "cpu": "cpu  6592316 1232 4439005 383891081 592416 0 4563865 168537 0 0\ncpu0 1648346 335 1112837 95972853 148806 0 2736422 42129 0 0\ncpu1 1648805 345 1110654 95976077 148533 0 1244192 42285 0 0\ncpu2 1647540 134 1108665 95973423 148431 0 390248 42151 0 0\ncpu3 1647624 416 1106848 95968727 146644 0 193002 41969 0 0\nintr 4967251814 44 9 0 0 565 0 0 0 0 0 0 0 3 0 0 995458 0 0 0 0 0 0 0 0 0 24162 0 2664012 512588 0 0 0 2664494 2661092 2658949 2667623 0 515814 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nctxt 8308014188\nbtime 1791076096\nprocesses 1379136\nprocs_running 1\nprocs_blocked 0\nsoftirq 925850676 0 142511619 11143 191949719 497776 0 484 463241942 40300 127597693\n"
+  },
+  "observations": [
+    {
+      "mode": "batch",
+      "duration_ns": 2100919095,
+      "calls": [
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "printf '__P34_BEGIN_0__\\n'; vtysh -c 'show bgp ipv4 unicast summary json'; r=$?; printf '__P34_END_0_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_1__\\n'; ip route get 10.34.91.2; r=$?; printf '__P34_END_1_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_2__\\n'; ping -I 10.34.91.1 -c 3 -W 2 10.34.91.2; r=$?; printf '__P34_END_2_%s__\\n' \"$r\""
+          ],
+          "duration_ns": 2100904889,
+          "rc": 0,
+          "stdout": "__P34_BEGIN_0__\n{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:04\",\n      \"peerUptimeMsec\":4000,\n      \"peerUptimeEstablishedEpoch\":1792079187,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n__P34_END_0_0__\n__P34_BEGIN_1__\n10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n__P34_END_1_0__\n__P34_BEGIN_2__\nPING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.052 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.053 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.042 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.042/0.049/0.053 ms\n__P34_END_2_0__\n",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:04\",\n      \"peerUptimeMsec\":4000,\n      \"peerUptimeEstablishedEpoch\":1792079187,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n"
+        },
+        {
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n"
+        },
+        {
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.052 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.053 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.042 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.042/0.049/0.053 ms\n"
+        }
+      ],
+      "contract_ok": true
+    },
+    {
+      "mode": "separate",
+      "duration_ns": 2242126249,
+      "calls": [
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "vtysh -c 'show bgp ipv4 unicast summary json'"
+          ],
+          "duration_ns": 87250919,
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:06\",\n      \"peerUptimeMsec\":6000,\n      \"peerUptimeEstablishedEpoch\":1792079187,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "ip route get 10.34.91.2"
+          ],
+          "duration_ns": 77623855,
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "ping -I 10.34.91.1 -c 3 -W 2 10.34.91.2"
+          ],
+          "duration_ns": 2077228003,
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.054 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.050 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.054 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.050/0.052/0.054 ms\n",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:06\",\n      \"peerUptimeMsec\":6000,\n      \"peerUptimeEstablishedEpoch\":1792079187,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n"
+        },
+        {
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n"
+        },
+        {
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.054 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.050 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.054 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.050/0.052/0.054 ms\n"
+        }
+      ],
+      "contract_ok": true
+    }
+  ],
+  "controls": [
+    {
+      "mode": "batch",
+      "duration_ns": 62554205,
+      "calls": [
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "printf '__P34_BEGIN_0__\\n'; true; r=$?; printf '__P34_END_0_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_1__\\n'; true; r=$?; printf '__P34_END_1_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_2__\\n'; true; r=$?; printf '__P34_END_2_%s__\\n' \"$r\""
+          ],
+          "duration_ns": 62541638,
+          "rc": 0,
+          "stdout": "__P34_BEGIN_0__\n__P34_END_0_0__\n__P34_BEGIN_1__\n__P34_END_1_0__\n__P34_BEGIN_2__\n__P34_END_2_0__\n",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        }
+      ]
+    },
+    {
+      "mode": "separate",
+      "duration_ns": 204536366,
+      "calls": [
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 64145399,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 71596512,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "sudo",
+            "docker",
+            "exec",
+            "clab-p34r2netlab-a",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 68763748,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        }
+      ]
+    }
+  ],
+  "deploy": {
+    "argv": [
+      "netlab",
+      "up"
+    ],
+    "duration_ns": 2682157313,
+    "rc": 0,
+    "stdout": "Creating configuration files\n[CONFIG]  a: initial,routing,hosts\n[CONFIG]  b: initial,routing,hosts (shared)\nCreated provider configuration file: clab.yml\nCreated pickled transformed topology data into netlab.snapshot.pickle\nCreated group_vars for all\nCreated group_vars for modules\nCreated group_vars for linux\nCreated host_vars for a, b\nCreated minimized Ansible inventory hosts.yml\nCreated Ansible configuration file: ansible.cfg\nChecking virtualization provider installation\nOK: clab installed and working correctly\nStarting clab nodes\n [INFO] Setting containerlab runtime to docker\nprovider clab: executing containerlab deploy --reconfigure -t clab.yml\n\u001b[1m\u256d\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u252c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u252c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u252c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u256e\u001b[0m\n\u001b[1m\u2502\u001b[0m\u001b[1m        Name        \u001b[0m\u001b[1m\u2502\u001b[0m\u001b[1m          Kind/Image          \u001b[0m\u001b[1m\u2502\u001b[0m\u001b[1m  State  \u001b[0m\u001b[1m\u2502\u001b[0m\u001b[1m  IPv4/6 Address \u001b[0m\u001b[1m\u2502\u001b[0m\n\u001b[1m\u251c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u253c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u253c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u253c\u001b[0m\u001b[1m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\u001b[1m\u2524\u001b[0m\n\u2502 clab-p34r2netlab-a \u2502 linux                        \u2502 running \u2502 192.168.121.101 \u2502\n\u2502                    \u2502 quay.io/frrouting/frr:10.4.1 \u2502         \u2502 fd00:df:1ab::2  \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 clab-p34r2netlab-b \u2502 linux                        \u2502 running \u2502 192.168.121.102 \u2502\n\u2502                    \u2502 quay.io/frrouting/frr:10.4.1 \u2502         \u2502 fd00:df:1ab::3  \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\nDeploying initial device configurations\nConfig Deploying device configurations\n [INFO] Executing initial configuration for node a (namespace\n          clab-p34r2netlab-a)\n [INFO] Executing initial configuration for node b (namespace\n          clab-p34r2netlab-b)\n [INFO] Executing routing configuration for node b (namespace\n          clab-p34r2netlab-b)\n [INFO] Executing routing configuration for node a (namespace\n          clab-p34r2netlab-a)\n\nResults of configuration script deployments\n================================================================================\na                Script:  initial,routing\nb                Script:  initial,routing\n\n\nOK: Lab devices configured\n",
+    "stderr": "15:46:23 INFO Containerlab started version=0.79.0\n15:46:23 INFO Parsing & checking topology file=clab.yml\n15:46:23 INFO Removing directory path=<redacted-lab-path> INFO Creating docker network name=netlab_mgmt IPv4 subnet=192.168.121.0/24 IPv6 subnet=fd00:df:1ab::/64 MTU=0\n15:46:23 INFO Creating lab directory path=<redacted-lab-path> INFO Creating container name=b\n15:46:23 INFO Creating container name=a\n15:46:23 INFO Created link: a:eth1 \u25aa\u2504\u2504\u25aa b:eth1\n15:46:23 INFO Adding host entries path=/etc/hosts\n15:46:23 INFO Adding SSH config for nodes path=/etc/ssh/ssh_config.d/clab-p34r2netlab.conf\n15:46:23 INFO containerlab version\n  \ud83c\udf89=\n  \u2502 A newer containerlab version (0.81.1) is available!\n  \u2502 Release notes: https://containerlab.dev/rn/0.81/#0811\n  \u2502 Run 'clab version upgrade' or see https://containerlab.dev/install/ for other installation options.\nWarning in ansible: Cannot determine Ansible version: No module named 'ansible'\n\nWarning: The following warnings were generated during the 'netlab initial' processing\nWarning: ansible: Cannot determine Ansible version: No module named 'ansible'\n",
+    "timeout": false
+  },
+  "configure": {
+    "argv": [
+      "bash",
+      "-c",
+      "set -euo pipefail\nrun() { local n=$1; shift; case \"$n\" in\na) sudo docker exec clab-p34r2netlab-a \"$@\";;\nb) sudo docker exec clab-p34r2netlab-b \"$@\";;\nesac; }\nsource <redacted-lab-path>"
+    ],
+    "duration_ns": 6559595246,
+    "rc": 0,
+    "stdout": "BGP router identifier 10.34.91.1, local AS number 65001 VRF default vrf-id 0\nBGP table version 2\nRIB entries 3, using 384 bytes of memory\nPeers 1, using 17 KiB of memory\n\nNeighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc\n10.34.0.2       4      65002         5         5        2    0    0 00:00:01            1        2 N/A\n\nTotal number of neighbors 1\n10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \nPING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.056 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.052 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.044 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.044/0.050/0.056 ms\nCONTRACT_OK\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "image": {
+    "argv": [
+      "sudo",
+      "docker",
+      "inspect",
+      "--format",
+      "{{.Image}}",
+      "clab-p34r2netlab-a"
+    ],
+    "duration_ns": 29140219,
+    "rc": 0,
+    "stdout": "sha256:f8c6e1e9b0a442bb66bdd3d0cced76129a6dbff6cf510928969581c7b065ec12\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "order": [
+    "batch",
+    "separate"
+  ],
+  "ok": true,
+  "cleanup": {
+    "argv": [
+      "netlab",
+      "down"
+    ],
+    "duration_ns": 1392537838,
+    "rc": 0,
+    "stdout": "Checking virtualization provider installation\nOK: clab installed and working correctly\nStopping clab nodes\n [INFO] Setting containerlab runtime to docker\nprovider clab: executing containerlab destroy --cleanup -t clab.yml\n",
+    "stderr": "15:46:36 INFO Parsing & checking topology file=clab.yml\n15:46:36 INFO Parsing & checking topology file=clab.yml\n15:46:36 INFO Destroying lab name=p34r2netlab\n15:46:36 INFO Removed container name=clab-p34r2netlab-a\n15:46:36 INFO Removed container name=clab-p34r2netlab-b\n15:46:36 INFO Removing host entries path=/etc/hosts\n15:46:36 INFO Removing SSH config path=/etc/ssh/ssh_config.d/clab-p34r2netlab.conf\n",
+    "timeout": false
+  },
+  "after": {
+    "time_utc": "2026-10-15T15:46:36Z",
+    "load": "1.71 1.58 1.11 1/511 1380672\n",
+    "memory": "MemTotal:        4015988 kB\nMemFree:          844732 kB\nMemAvailable:    2068104 kB\nBuffers:           83636 kB\nCached:          1316140 kB\nSwapCached:            0 kB\nActive:           945976 kB\nInactive:        1844764 kB\nActive(anon):     393508 kB\nInactive(anon):  1049268 kB\nActive(file):     552468 kB\nInactive(file):   795496 kB\nUnevictable:         128 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               340 kB\nWriteback:             0 kB\nAnonPages:       1321400 kB\nMapped:           426164 kB\nShmem:             51928 kB\nKReclaimable:     160272 kB\nSlab:             242840 kB\nSReclaimable:     160272 kB\nSUnreclaim:        82568 kB\nKernelStack:        8256 kB\nPageTables:        11188 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     2007992 kB\nCommitted_AS:    4172776 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       20080 kB\nVmallocChunk:          0 kB\nPercpu:             5664 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1044480 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      175976 kB\nDirectMap2M:     4018176 kB\n",
+    "cpu": "cpu  6592876 1232 4439334 383896107 592490 0 4563916 168540 0 0\ncpu0 1648564 335 1112920 95974027 148833 0 2736444 42130 0 0\ncpu1 1648891 345 1110742 95977396 148539 0 1244208 42286 0 0\ncpu2 1647702 134 1108753 95974642 148454 0 390254 42152 0 0\ncpu3 1647717 416 1106917 95970040 146663 0 193009 41970 0 0\nintr 4967376889 44 9 0 0 565 0 0 0 0 0 0 0 3 0 0 995474 0 0 0 0 0 0 0 0 0 24162 0 2664113 512622 0 0 0 2664728 2661286 2659128 2667817 0 515828 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nctxt 8308237985\nbtime 1791076096\nprocesses 1380594\nprocs_running 1\nprocs_blocked 0\nsoftirq 925876991 0 142514460 11152 191952824 497784 0 485 463249706 40300 127610280\n"
+  }
+}

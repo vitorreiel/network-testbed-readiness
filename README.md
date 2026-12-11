@@ -8,7 +8,7 @@ Este artefato acompanha o estudo de prontidão funcional e custo de observação
 - `consultas-pareadas.json`: medidas dos dois modos de consulta após prontidão.
 - `contratos-ebgp.json`: resultados do contrato funcional eBGP.
 - `auditoria-ospf-e-tempos.json`: reanálise de tempos e contrato OSPF.
-- [`artifacts/p34-execution-artifact.zip`](artifacts/p34-execution-artifact.zip): scripts, entradas, protocolo e registros da etapa de custo de observação.
+- [`experimentos/custo-observacao/README.md`](experimentos/custo-observacao/README.md): diretório com scripts, entradas, protocolo e registros da etapa de custo de observação.
 - `SHA256SUMS`: hashes dos resultados e do pacote de execução.
 
 ## Selos considerados
@@ -17,7 +17,7 @@ Disponíveis e Funcionais para reanálise offline. Não reivindicamos Experiment
 
 ## Informações básicas e dependências
 
-Os resultados foram obtidos em VM Linux e servidor físico com fluxos de rede preparados. A reanálise da campanha de observação usa Python 3.10 ou superior e biblioteca padrão; gráficos requerem Matplotlib. A execução requer Docker, Containerlab, `kubectl`, KNE, netlab, Kind com componentes de rede e Clabernetes. As versões observadas e limitações estão no protocolo incluído no ZIP. Binários e imagens de terceiros não são redistribuídos.
+Os resultados foram obtidos em VM Linux e servidor físico com fluxos de rede preparados. A reanálise da campanha de observação usa Python 3.10 ou superior e biblioteca padrão; gráficos requerem Matplotlib. A execução requer Docker, Containerlab, `kubectl`, KNE, netlab, Kind com componentes de rede e Clabernetes. As versões observadas e limitações estão no protocolo no diretório de execução. Binários e imagens de terceiros não são redistribuídos.
 
 ## Segurança
 
@@ -25,7 +25,7 @@ Os executores criam e removem topologias e workloads. Execute apenas em uma VM d
 
 ## Instalação
 
-Baixe e extraia o pacote em `artifacts/p34-execution-artifact.zip`. O README interno descreve dependências, parâmetros de ambiente e organização. Para validar a integridade dos arquivos na raiz do repositório:
+Consulte [`experimentos/custo-observacao/README.md`](experimentos/custo-observacao/README.md), que descreve dependências, parâmetros de ambiente e organização dos arquivos. Os scripts e os resultados estão disponíveis diretamente nessa pasta. Para validar a integridade dos arquivos na raiz do repositório:
 
 ```sh
 shasum -a 256 -c SHA256SUMS
@@ -35,7 +35,7 @@ No Linux, `sha256sum -c SHA256SUMS` substitui `shasum`.
 
 ## Teste mínimo
 
-Dentro da pasta `p34-observation/` extraída, execute:
+Dentro de `experimentos/custo-observacao/`, execute:
 
 ```sh
 python3 analyze.py
@@ -45,7 +45,7 @@ Esse comando reanalisa a coorte arquivada, sem criar containers ou acessar servi
 
 ## Experimentos
 
-O arquivo incluído contém os executores da avaliação de custo de observação, topologias, comandos funcionais e dados de referência. Siga o README e o protocolo internos para qualificar a bancada e executar em diretório vazio. Uma reprodução nova deve usar diretório separado e não substituir os resultados arquivados. O pacote não oferece um comando único para reconstruir todas as campanhas históricas; essas etapas têm dependências e preparação próprias descritas no artefato local.
+O diretório incluído contém os executores da avaliação de custo de observação, topologias, comandos funcionais e dados de referência. Siga o README e o protocolo internos para qualificar a bancada e executar em diretório vazio. Uma reprodução nova deve usar diretório separado e não substituir os resultados arquivados. O pacote não oferece um comando único para reconstruir todas as campanhas históricas; essas etapas têm dependências e preparação próprias descritas no artefato local.
 
 ## Licença
 

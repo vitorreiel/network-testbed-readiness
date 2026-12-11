@@ -1,0 +1,97 @@
+[
+  {
+    "argv": [
+      "uname",
+      "-a"
+    ],
+    "duration_ns": 1678926,
+    "rc": 0,
+    "stdout": "Linux p34-lab 6.12.111+deb13-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.111-1 (2026-09-28) x86_64 GNU/Linux\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "python3",
+      "--version"
+    ],
+    "duration_ns": 1481911,
+    "rc": 0,
+    "stdout": "Python 3.13.5\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "sudo",
+      "docker",
+      "version"
+    ],
+    "duration_ns": 30313384,
+    "rc": 0,
+    "stdout": "Client:\n Version:           26.1.5+dfsg1\n API version:       1.45\n Go version:        go1.24.4\n Git commit:        a72d7cd\n Built:             Thu Aug 13 05:35:47 2026\n OS/Arch:           linux/amd64\n Context:           default\n\nServer:\n Engine:\n  Version:          26.1.5+dfsg1\n  API version:      1.45 (minimum version 1.24)\n  Go version:       go1.24.4\n  Git commit:       411e817\n  Built:            Thu Aug 13 05:35:47 2026\n  OS/Arch:          linux/amd64\n  Experimental:     false\n containerd:\n  Version:          1.7.24~ds1\n  GitCommit:        1.7.24~ds1-6+deb13u1\n runc:\n  Version:          1.1.15+ds1\n  GitCommit:        1.1.15+ds1-2+b4\n docker-init:\n  Version:          0.19.0\n  GitCommit:        \n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "sudo",
+      "containerlab",
+      "version"
+    ],
+    "duration_ns": 241032712,
+    "rc": 0,
+    "stdout": "\n \u28f4\u287e\u281b\u281b\u2816 \u28a0\u28f6\u281f\u281b\u28b7\u28e6 \u28b8\u28ff\u28e7  \u28ff \u2818\u281b\u28bb\u285f\u281b\u281b  \u28fe\u28ff\u2840  \u28ff\u2847 \u28ff\u28ff\u2844 \u28b8\u2847 \u28ff\u285f\u281b\u281b\u2803\u28b8\u28ff\u281b\u281b\u28f7\u2844 \u001b[38;2;0;201;255m\u28ff\u2847\u001b[0m      \u001b[38;2;0;201;255m\u28ff\u2847\u001b[0m    \n\u28b8\u28ff     \u28ff\u2847   \u28ff\u2847\u28b8\u28ff\u2839\u28e7\u2840\u28ff   \u28b8\u2847   \u28f8\u284f\u28b9\u28e7  \u28ff\u2847 \u28ff\u284f\u28bf\u28c4\u28b8\u2847 \u28ff\u28e7\u28e4\u28e4 \u28b8\u28ff\u28c0\u28c0\u28fe\u2807 \u001b[38;2;0;201;255m\u28ff\u2847\u2810\u281f\u281b\u28bf\u2846\u001b[0m \u001b[38;2;0;201;255m\u28ff\u2877\u281b\u28bf\u28c6\u001b[0m \n\u2818\u28ff\u28c4  \u2840 \u28bb\u28e7\u2840 \u28e0\u28ff\u2803\u28b8\u28ff \u2818\u28f7\u28ff   \u28b8\u2847  \u28a0\u28ff\u2837\u2836\u28bf\u2846 \u28ff\u2847 \u28ff\u2847 \u28bb\u28fe\u2847 \u28ff\u2847   \u28b8\u28ff\u2809\u28bb\u28e7\u2840 \u001b[38;2;0;201;255m\u28ff\u2847\u28b0\u285f\u281b\u28fb\u2847\u001b[0m \u001b[38;2;0;201;255m\u28ff\u2847\u001b[0m \u001b[38;2;0;201;255m\u28f8\u287f\u001b[0m \n \u2808\u2819\u281b\u281b\u2809  \u2809\u281b\u281b\u280b\u2801 \u2818\u281b  \u2808\u281b   \u2818\u2803  \u281a\u2803  \u2818\u281b \u281b\u2803 \u281b\u2803  \u2819\u2803 \u281b\u281b\u281b\u281b\u2803\u2818\u281b  \u2819\u2813 \u001b[38;2;0;201;255m\u281b\u2803\u2808\u281b\u281b\u2819\u2803\u001b[0m \u001b[38;2;0;201;255m\u281b\u281b\u281b\u281b\u2801\u001b[0m \n\n    version: 0.79.0\n     commit: 5ae50094a\n       date: 2026-08-21T12:00:52Z\n     source: https://github.com/srl-labs/containerlab\n rel. notes: https://containerlab.dev/rn/0.79/\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "<redacted-lab-path>",
+      "version"
+    ],
+    "duration_ns": 19501582,
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Error: unknown command \"version\" for \"kne\"\nRun 'kne --help' for usage.\n",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "netlab",
+      "version"
+    ],
+    "duration_ns": 621982727,
+    "rc": 0,
+    "stdout": "netlab version 26.09\n  executable location: <redacted-lab-path>  package location: ['<redacted-lab-path>']\n  no user defaults\n\nRequired packages:\n  python-box: 7.4.1\n  Jinja2: 3.1.6\n  PyYAML: 6.0.3\n  netaddr: 1.3.0\n  requests: 2.34.2\n  filelock: 4.0.7\n  rich: 15.0.0\n\nOptional packages:\n  ruamel.yaml: not installed\n\nAnsible components:\n  ansible: not installed\n  ansible-core: not installed\n  ansible-pylibssh: not installed\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "kubectl",
+      "version"
+    ],
+    "duration_ns": 51658212,
+    "rc": 0,
+    "stdout": "Client Version: v1.37.1\nKustomize Version: v5.8.1\nServer Version: v1.36.1\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "kubectl",
+      "get",
+      "deployment",
+      "-n",
+      "c9s",
+      "-o",
+      "json"
+    ],
+    "duration_ns": 64439017,
+    "rc": 0,
+    "stdout": "{\n    \"apiVersion\": \"v1\",\n    \"items\": [\n        {\n            \"apiVersion\": \"apps/v1\",\n            \"kind\": \"Deployment\",\n            \"metadata\": {\n                \"annotations\": {\n                    \"deployment.kubernetes.io/revision\": \"2\",\n                    \"meta.helm.sh/release-name\": \"clabernetes\",\n                    \"meta.helm.sh/release-namespace\": \"c9s\"\n                },\n                \"creationTimestamp\": \"2026-09-30T19:56:44Z\",\n                \"generation\": 2,\n                \"labels\": {\n                    \"app.kubernetes.io/managed-by\": \"Helm\",\n                    \"app.kubernetes.io/name\": \"clabernetes-manager\",\n                    \"chart\": \"clabernetes-0.6.0\",\n                    \"clabernetes/app\": \"clabernetes\",\n                    \"clabernetes/component\": \"manager\",\n                    \"clabernetes/name\": \"clabernetes-manager\",\n                    \"heritage\": \"Helm\",\n                    \"release\": \"clabernetes\",\n                    \"revision\": \"2\"\n                },\n                \"name\": \"clabernetes-manager\",\n                \"namespace\": \"c9s\",\n                \"resourceVersion\": \"288042\",\n                \"uid\": \"55c2cb3e-482f-4f69-96a9-fd212054542a\"\n            },\n            \"spec\": {\n                \"progressDeadlineSeconds\": 600,\n                \"replicas\": 1,\n                \"revisionHistoryLimit\": 10,\n                \"selector\": {\n                    \"matchLabels\": {\n                        \"clabernetes/app\": \"clabernetes\",\n                        \"clabernetes/component\": \"manager\",\n                        \"release\": \"clabernetes\"\n                    }\n                },\n                \"strategy\": {\n                    \"rollingUpdate\": {\n                        \"maxSurge\": 1,\n                        \"maxUnavailable\": 0\n                    },\n                    \"type\": \"RollingUpdate\"\n                },\n                \"template\": {\n                    \"metadata\": {\n                        \"labels\": {\n                            \"app.kubernetes.io/name\": \"clabernetes-manager\",\n                            \"chart\": \"clabernetes-0.6.0\",\n                            \"clabernetes/app\": \"clabernetes\",\n                            \"clabernetes/component\": \"manager\",\n                            \"clabernetes/name\": \"clabernetes-manager\",\n                            \"heritage\": \"Helm\",\n                            \"release\": \"clabernetes\",\n                            \"revision\": \"2\"\n                        }\n                    },\n                    \"spec\": {\n                        \"containers\": [\n                            {\n                                \"command\": [\n                                    \"/clabernetes/manager\",\n                                    \"run\"\n                                ],\n                                \"env\": [\n                                    {\n                                        \"name\": \"APP_NAME\",\n                                        \"value\": \"clabernetes\"\n                                    },\n                                    {\n                                        \"name\": \"POD_NAME\",\n                                        \"valueFrom\": {\n                                            \"fieldRef\": {\n                                                \"apiVersion\": \"v1\",\n                                                \"fieldPath\": \"metadata.name\"\n                                            }\n                                        }\n                                    },\n                                    {\n                                        \"name\": \"POD_NAMESPACE\",\n                                        \"valueFrom\": {\n                                            \"fieldRef\": {\n                                                \"apiVersion\": \"v1\",\n                                                \"fieldPath\": \"metadata.namespace\"\n                                            }\n                                        }\n                                    },\n                                    {\n                                        \"name\": \"CLIENT_OPERATION_TIMEOUT_MULTIPLIER\",\n                                        \"value\": \"1\"\n                                    },\n                                    {\n                                        \"name\": \"MANAGER_LOGGER_LEVEL\",\n                                        \"value\": \"info\"\n                                    },\n                                    {\n                                        \"name\": \"CONTROLLER_LOGGER_LEVEL\",\n                                        \"value\": \"info\"\n                                    },\n                                    {\n                                        \"name\": \"LAUNCHER_IMAGE\",\n                                        \"value\": \"ghcr.io/srl-labs/clabernetes/clabernetes-launcher:0.6.0\"\n                                    }\n                                ],\n                                \"image\": \"ghcr.io/srl-labs/clabernetes/clabernetes-manager:0.6.0\",\n                                \"imagePullPolicy\": \"IfNotPresent\",\n                                \"livenessProbe\": {\n                                    \"failureThreshold\": 2,\n                                    \"httpGet\": {\n                                        \"path\": \"/alive\",\n                                        \"port\": 10443,\n                                        \"scheme\": \"HTTPS\"\n                                    },\n                                    \"periodSeconds\": 30,\n                                    \"successThreshold\": 1,\n                                    \"timeoutSeconds\": 5\n                                },\n                                \"name\": \"manager\",\n                                \"ports\": [\n                                    {\n                                        \"containerPort\": 10443,\n                                        \"name\": \"http\",\n                                        \"protocol\": \"TCP\"\n                                    }\n                                ],\n                                \"resources\": {\n                                    \"requests\": {\n                                        \"cpu\": \"50m\",\n                                        \"memory\": \"128Mi\"\n                                    }\n                                },\n                                \"terminationMessagePath\": \"/dev/termination-log\",\n                                \"terminationMessagePolicy\": \"File\"\n                            }\n                        ],\n                        \"dnsPolicy\": \"ClusterFirst\",\n                        \"initContainers\": [\n                            {\n                                \"command\": [\n                                    \"/clabernetes/manager\",\n                                    \"run\",\n                                    \"--initializer\"\n                                ],\n                                \"env\": [\n                                    {\n                                        \"name\": \"APP_NAME\",\n                                        \"value\": \"clabernetes\"\n                                    },\n                                    {\n                                        \"name\": \"POD_NAME\",\n                                        \"valueFrom\": {\n                                            \"fieldRef\": {\n                                                \"apiVersion\": \"v1\",\n                                                \"fieldPath\": \"metadata.name\"\n                                            }\n                                        }\n                                    },\n                                    {\n                                        \"name\": \"POD_NAMESPACE\",\n                                        \"valueFrom\": {\n                                            \"fieldRef\": {\n                                                \"apiVersion\": \"v1\",\n                                                \"fieldPath\": \"metadata.namespace\"\n                                            }\n                                        }\n                                    },\n                                    {\n                                        \"name\": \"CLIENT_OPERATION_TIMEOUT_MULTIPLIER\",\n                                        \"value\": \"1\"\n                                    },\n                                    {\n                                        \"name\": \"MANAGER_LOGGER_LEVEL\",\n                                        \"value\": \"info\"\n                                    },\n                                    {\n                                        \"name\": \"CONTROLLER_LOGGER_LEVEL\",\n                                        \"value\": \"info\"\n                                    },\n                                    {\n                                        \"name\": \"LAUNCHER_IMAGE\",\n                                        \"value\": \"ghcr.io/srl-labs/clabernetes/clabernetes-launcher:0.6.0\"\n                                    }\n                                ],\n                                \"image\": \"ghcr.io/srl-labs/clabernetes/clabernetes-manager:0.6.0\",\n                                \"imagePullPolicy\": \"IfNotPresent\",\n                                \"name\": \"init\",\n                                \"resources\": {\n                                    \"requests\": {\n                                        \"cpu\": \"50m\",\n                                        \"memory\": \"128Mi\"\n                                    }\n                                },\n                                \"terminationMessagePath\": \"/dev/termination-log\",\n                                \"terminationMessagePolicy\": \"File\"\n                            }\n                        ],\n                        \"restartPolicy\": \"Always\",\n                        \"schedulerName\": \"default-scheduler\",\n                        \"securityContext\": {},\n                        \"serviceAccount\": \"clabernetes-service-account\",\n                        \"serviceAccountName\": \"clabernetes-service-account\",\n                        \"terminationGracePeriodSeconds\": 10\n                    }\n                }\n            },\n            \"status\": {\n                \"availableReplicas\": 1,\n                \"conditions\": [\n                    {\n                        \"lastTransitionTime\": \"2026-09-30T19:56:44Z\",\n                        \"lastUpdateTime\": \"2026-09-30T20:00:34Z\",\n                        \"message\": \"ReplicaSet \\\"clabernetes-manager-7b9df57795\\\" has successfully progressed.\",\n                        \"reason\": \"NewReplicaSetAvailable\",\n                        \"status\": \"True\",\n                        \"type\": \"Progressing\"\n                    },\n                    {\n                        \"lastTransitionTime\": \"2026-10-04T01:09:17Z\",\n                        \"lastUpdateTime\": \"2026-10-04T01:09:17Z\",\n                        \"message\": \"Deployment has minimum availability.\",\n                        \"reason\": \"MinimumReplicasAvailable\",\n                        \"status\": \"True\",\n                        \"type\": \"Available\"\n                    }\n                ],\n                \"observedGeneration\": 2,\n                \"readyReplicas\": 1,\n                \"replicas\": 1,\n                \"terminatingReplicas\": 0,\n                \"updatedReplicas\": 1\n            }\n        }\n    ],\n    \"kind\": \"List\",\n    \"metadata\": {\n        \"resourceVersion\": \"\"\n    }\n}\n",
+    "stderr": "",
+    "timeout": false
+  }
+]
