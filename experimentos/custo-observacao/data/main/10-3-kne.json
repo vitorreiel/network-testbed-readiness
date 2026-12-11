@@ -1,0 +1,304 @@
+{
+  "block": 10,
+  "position": 3,
+  "flow": "kne",
+  "before": {
+    "time_utc": "2026-10-15T15:44:51Z",
+    "load": "1.70 1.45 1.01 1/513 1370757\n",
+    "memory": "MemTotal:        4015988 kB\nMemFree:          884796 kB\nMemAvailable:    2105540 kB\nBuffers:           83412 kB\nCached:          1313704 kB\nSwapCached:            0 kB\nActive:           948040 kB\nInactive:        1846140 kB\nActive(anon):     395488 kB\nInactive(anon):  1053364 kB\nActive(file):     552552 kB\nInactive(file):   792776 kB\nUnevictable:         128 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               492 kB\nWriteback:             0 kB\nAnonPages:       1331312 kB\nMapped:           424780 kB\nShmem:             51896 kB\nKReclaimable:     160288 kB\nSlab:             242740 kB\nSReclaimable:     160288 kB\nSUnreclaim:        82452 kB\nKernelStack:        8256 kB\nPageTables:        11164 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     2007992 kB\nCommitted_AS:    4175216 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       20096 kB\nVmallocChunk:          0 kB\nPercpu:             5664 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1044480 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      175976 kB\nDirectMap2M:     4018176 kB\n",
+    "cpu": "cpu  6588130 1232 4436675 383864085 590529 0 4563585 168483 0 0\ncpu0 1647335 335 1112251 95966092 148353 0 2736275 42115 0 0\ncpu1 1647800 345 1110076 95969261 148086 0 1244121 42273 0 0\ncpu2 1646427 134 1108090 95966671 148002 0 390212 42138 0 0\ncpu3 1646567 416 1106256 95962060 146087 0 192976 41956 0 0\nintr 4966208980 44 9 0 0 565 0 0 0 0 0 0 0 3 0 0 995368 0 0 0 0 0 0 0 0 0 24145 0 2663453 512468 0 0 0 2662829 2659180 2656713 2665341 0 515743 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nctxt 8305965120\nbtime 1791076096\nprocesses 1370679\nprocs_running 1\nprocs_blocked 0\nsoftirq 925661704 0 142492687 11085 191893234 497731 0 484 463191967 40300 127534216\n"
+  },
+  "observations": [
+    {
+      "mode": "separate",
+      "duration_ns": 2328145655,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "vtysh -c 'show bgp ipv4 unicast summary json'"
+          ],
+          "duration_ns": 118994182,
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:04\",\n      \"peerUptimeMsec\":4000,\n      \"peerUptimeEstablishedEpoch\":1792079095,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "ip route get 10.34.91.2"
+          ],
+          "duration_ns": 104631864,
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "ping -I 10.34.91.1 -c 3 -W 2 10.34.91.2"
+          ],
+          "duration_ns": 2104493068,
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.036 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.048 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.087 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.036/0.057/0.087 ms\n",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:04\",\n      \"peerUptimeMsec\":4000,\n      \"peerUptimeEstablishedEpoch\":1792079095,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n"
+        },
+        {
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n"
+        },
+        {
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.036 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.048 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.087 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.036/0.057/0.087 ms\n"
+        }
+      ],
+      "contract_ok": true
+    },
+    {
+      "mode": "batch",
+      "duration_ns": 2164173063,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "printf '__P34_BEGIN_0__\\n'; vtysh -c 'show bgp ipv4 unicast summary json'; r=$?; printf '__P34_END_0_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_1__\\n'; ip route get 10.34.91.2; r=$?; printf '__P34_END_1_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_2__\\n'; ping -I 10.34.91.1 -c 3 -W 2 10.34.91.2; r=$?; printf '__P34_END_2_%s__\\n' \"$r\""
+          ],
+          "duration_ns": 2164158627,
+          "rc": 0,
+          "stdout": "__P34_BEGIN_0__\n{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:07\",\n      \"peerUptimeMsec\":7000,\n      \"peerUptimeEstablishedEpoch\":1792079095,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n__P34_END_0_0__\n__P34_BEGIN_1__\n10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n__P34_END_1_0__\n__P34_BEGIN_2__\nPING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.036 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.044 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.043 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.036/0.041/0.044 ms\n__P34_END_2_0__\n",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:07\",\n      \"peerUptimeMsec\":7000,\n      \"peerUptimeEstablishedEpoch\":1792079095,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n"
+        },
+        {
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n"
+        },
+        {
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.036 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.044 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.043 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.036/0.041/0.044 ms\n"
+        }
+      ],
+      "contract_ok": true
+    }
+  ],
+  "controls": [
+    {
+      "mode": "separate",
+      "duration_ns": 329025023,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 132028461,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 99891926,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 97080085,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        }
+      ]
+    },
+    {
+      "mode": "batch",
+      "duration_ns": 98377347,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "exec",
+            "-n",
+            "p34-r2-observer-kne",
+            "node-a",
+            "--",
+            "sh",
+            "-c",
+            "printf '__P34_BEGIN_0__\\n'; true; r=$?; printf '__P34_END_0_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_1__\\n'; true; r=$?; printf '__P34_END_1_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_2__\\n'; true; r=$?; printf '__P34_END_2_%s__\\n' \"$r\""
+          ],
+          "duration_ns": 98361633,
+          "rc": 0,
+          "stdout": "__P34_BEGIN_0__\n__P34_END_0_0__\n__P34_BEGIN_1__\n__P34_END_1_0__\n__P34_BEGIN_2__\n__P34_END_2_0__\n",
+          "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        }
+      ]
+    }
+  ],
+  "deploy": {
+    "argv": [
+      "<redacted-lab-path>",
+      "create",
+      "<redacted-lab-path>"
+    ],
+    "duration_ns": 1669747392,
+    "rc": 0,
+    "stdout": "",
+    "stderr": "I1015 15:44:51.230971 1370758 topo.go:187] Trying in-cluster configuration\nI1015 15:44:51.231149 1370758 topo.go:190] Falling back to kubeconfig: \"<redacted-lab-path>"\nI1015 15:44:51.233399 1370758 topo.go:549] Adding Link: node-a:eth1 node-b:eth1\nI1015 15:44:51.233427 1370758 topo.go:595] Adding Node: node-a:HOST\nI1015 15:44:51.233449 1370758 topo.go:595] Adding Node: node-b:HOST\nW1015 15:44:51.322393 1370758 topo.go:282] Failed to refresh GAR access, cluster may need to be re-created using `kne teardown` and `kne deploy`\nI1015 15:44:51.330403 1370758 topo.go:341] All cluster nodes (1) are ready\nI1015 15:44:51.333737 1370758 topo.go:669] Validating Node Constraints\nI1015 15:44:51.339022 1370758 topo.go:677] Creating namespace for topology: \"p34-r2-observer-kne\"\nI1015 15:44:51.342637 1370758 topo.go:690] Server Namespace: &Namespace{ObjectMeta:{p34-r2-observer-kne    e272d9af-13b5-44cb-b4bb-1c86cc9069f7 1856556 0 2026-10-15 15:44:51 +0000 UTC <nil> <nil> map[kne-topology:true kubernetes.io/metadata.name:p34-r2-observer-kne] map[] [] [] [{kne Update v1 2026-10-15 15:44:51 +0000 UTC FieldsV1 {\"f:metadata\":{\"f:labels\":{\".\":{},\"f:kne-topology\":{},\"f:kubernetes.io/metadata.name\":{}}}} }]},Spec:NamespaceSpec{Finalizers:[kubernetes],},Status:NamespaceStatus{Phase:Active,Conditions:[]NamespaceCondition{},},}\nI1015 15:44:51.342756 1370758 topo.go:758] Getting topology specs for namespace p34-r2-observer-kne\nI1015 15:44:51.342765 1370758 topo.go:636] Getting topology specs for node node-b\nI1015 15:44:51.342783 1370758 topo.go:636] Getting topology specs for node node-a\nI1015 15:44:51.342803 1370758 topo.go:771] Creating topology for meshnet node node-b\nI1015 15:44:51.343278 1370758 topo.go:771] Creating topology for meshnet node node-a\nI1015 15:44:51.350484 1370758 topo.go:697] Creating Node Pods and Generating certs\nI1015 15:44:51.350572 1370758 node.go:465] Creating Pod:\n name:\"node-b\" config:{command:\"/sbin/tini\" command:\"--\" command:\"/usr/lib/frr/docker-start\" image:\"quay.io/frrouting/frr:10.4.1\" entry_command:\"kubectl exec -it node-b -- sh\" config_path:\"/etc\" config_file:\"config\"} vendor:HOST interfaces:{key:\"eth1\" value:{int_name:\"eth1\" peer_name:\"node-a\" peer_int_name:\"eth1\"}}\nI1015 15:44:51.350571 1370758 node.go:465] Creating Pod:\n name:\"node-a\" config:{command:\"/sbin/tini\" command:\"--\" command:\"/usr/lib/frr/docker-start\" image:\"quay.io/frrouting/frr:10.4.1\" entry_command:\"kubectl exec -it node-a -- sh\" config_path:\"/etc\" config_file:\"config\"} vendor:HOST interfaces:{key:\"eth1\" value:{int_name:\"eth1\" peer_name:\"node-b\" peer_int_name:\"eth1\"}}\nI1015 15:44:51.357573 1370758 node.go:593] no services found\nI1015 15:44:51.358180 1370758 topo.go:715] Node \"node-a\" (vendor: \"HOST\", model: \"\") resource created\nI1015 15:44:51.358208 1370758 topo.go:717] Generating Self-Signed Certificates for node \"node-a\" (vendor: \"HOST\", model: \"\")\nI1015 15:44:51.361143 1370758 node.go:593] no services found\nI1015 15:44:51.361164 1370758 topo.go:715] Node \"node-b\" (vendor: \"HOST\", model: \"\") resource created\nI1015 15:44:51.361181 1370758 topo.go:717] Generating Self-Signed Certificates for node \"node-b\" (vendor: \"HOST\", model: \"\")\nI1015 15:44:52.880211 1370758 topo.go:854] Node \"node-a\" (vendor: \"HOST\", model: \"\"): Status RUNNING\nI1015 15:44:52.880267 1370758 topo.go:854] Node \"node-b\" (vendor: \"HOST\", model: \"\"): Status RUNNING\nI1015 15:44:52.880280 1370758 topo.go:314] Topology \"p34-r2-observer-kne\" created\nLog files can be found in:\n    /tmp/kne.p34-lab.debian.log.INFO.20261015-154451.1370758\n    /tmp/kne.p34-lab.debian.log.WARNING.20261015-154451.1370758\n",
+    "timeout": false
+  },
+  "configure": {
+    "argv": [
+      "bash",
+      "-c",
+      "set -euo pipefail\nrun() { local n=$1; shift; case \"$n\" in\na) kubectl exec -n p34-r2-observer-kne node-a -- \"$@\";;\nb) kubectl exec -n p34-r2-observer-kne node-b -- \"$@\";;\nesac; }\nsource <redacted-lab-path>"
+    ],
+    "duration_ns": 6772740150,
+    "rc": 0,
+    "stdout": "BGP router identifier 10.34.91.1, local AS number 65001 VRF default vrf-id 0\nBGP table version 2\nRIB entries 3, using 384 bytes of memory\nPeers 1, using 17 KiB of memory\n\nNeighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc\n10.34.0.2       4      65002         5         5        2    0    0 00:00:02            1        2 N/A\n\nTotal number of neighbors 1\n10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \nPING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.039 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.049 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.048 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.039/0.045/0.049 ms\nCONTRACT_OK\n",
+    "stderr": "Defaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-b\" out of: node-b, init-node-b (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\nDefaulted container \"node-a\" out of: node-a, init-node-a (init)\n",
+    "timeout": false
+  },
+  "image": {
+    "argv": [
+      "kubectl",
+      "get",
+      "pods",
+      "-n",
+      "p34-r2-observer-kne",
+      "-o",
+      "json"
+    ],
+    "duration_ns": 68221798,
+    "rc": 0,
+    "stdout": "{\n    \"apiVersion\": \"v1\",\n    \"items\": [\n        {\n            \"apiVersion\": \"v1\",\n            \"kind\": \"Pod\",\n            \"metadata\": {\n                \"creationTimestamp\": \"2026-10-15T15:44:51Z\",\n                \"generation\": 1,\n                \"labels\": {\n                    \"app\": \"node-a\",\n                    \"topo\": \"p34-r2-observer-kne\"\n                },\n                \"name\": \"node-a\",\n                \"namespace\": \"p34-r2-observer-kne\",\n                \"resourceVersion\": \"1856592\",\n                \"uid\": \"bc7a7481-d275-4e44-85c8-dea00b09cc5a\"\n            },\n            \"spec\": {\n                \"affinity\": {\n                    \"podAntiAffinity\": {\n                        \"preferredDuringSchedulingIgnoredDuringExecution\": [\n                            {\n                                \"podAffinityTerm\": {\n                                    \"labelSelector\": {\n                                        \"matchExpressions\": [\n                                            {\n                                                \"key\": \"topo\",\n                                                \"operator\": \"In\",\n                                                \"values\": [\n                                                    \"p34-r2-observer-kne\"\n                                                ]\n                                            }\n                                        ]\n                                    },\n                                    \"topologyKey\": \"kubernetes.io/hostname\"\n                                },\n                                \"weight\": 100\n                            }\n                        ]\n                    }\n                },\n                \"containers\": [\n                    {\n                        \"command\": [\n                            \"/sbin/tini\",\n                            \"--\",\n                            \"/usr/lib/frr/docker-start\"\n                        ],\n                        \"image\": \"quay.io/frrouting/frr:10.4.1\",\n                        \"imagePullPolicy\": \"IfNotPresent\",\n                        \"name\": \"node-a\",\n                        \"resources\": {},\n                        \"securityContext\": {\n                            \"privileged\": true\n                        },\n                        \"terminationMessagePath\": \"/dev/termination-log\",\n                        \"terminationMessagePolicy\": \"File\",\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-9r4cs\",\n                                \"readOnly\": true\n                            }\n                        ]\n                    }\n                ],\n                \"dnsPolicy\": \"ClusterFirst\",\n                \"enableServiceLinks\": true,\n                \"initContainers\": [\n                    {\n                        \"args\": [\n                            \"2\",\n                            \"0\"\n                        ],\n                        \"image\": \"us-west1-docker.pkg.dev/kne-external/kne/init-wait:ga\",\n                        \"imagePullPolicy\": \"IfNotPresent\",\n                        \"name\": \"init-node-a\",\n                        \"resources\": {},\n                        \"terminationMessagePath\": \"/dev/termination-log\",\n                        \"terminationMessagePolicy\": \"File\",\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-9r4cs\",\n                                \"readOnly\": true\n                            }\n                        ]\n                    }\n                ],\n                \"nodeName\": \"p34kne-control-plane\",\n                \"preemptionPolicy\": \"PreemptLowerPriority\",\n                \"priority\": 0,\n                \"restartPolicy\": \"Always\",\n                \"schedulerName\": \"default-scheduler\",\n                \"securityContext\": {},\n                \"serviceAccount\": \"default\",\n                \"serviceAccountName\": \"default\",\n                \"terminationGracePeriodSeconds\": 0,\n                \"tolerations\": [\n                    {\n                        \"effect\": \"NoExecute\",\n                        \"key\": \"node.kubernetes.io/not-ready\",\n                        \"operator\": \"Exists\",\n                        \"tolerationSeconds\": 300\n                    },\n                    {\n                        \"effect\": \"NoExecute\",\n                        \"key\": \"node.kubernetes.io/unreachable\",\n                        \"operator\": \"Exists\",\n                        \"tolerationSeconds\": 300\n                    }\n                ],\n                \"volumes\": [\n                    {\n                        \"name\": \"kube-api-access-9r4cs\",\n                        \"projected\": {\n                            \"defaultMode\": 420,\n                            \"sources\": [\n                                {\n                                    \"serviceAccountToken\": {\n                                        \"expirationSeconds\": 3607,\n                                        \"path\": \"token\"\n                                    }\n                                },\n                                {\n                                    \"configMap\": {\n                                        \"items\": [\n                                            {\n                                                \"key\": \"ca.crt\",\n                                                \"path\": \"ca.crt\"\n                                            }\n                                        ],\n                                        \"name\": \"kube-root-ca.crt\"\n                                    }\n                                },\n                                {\n                                    \"downwardAPI\": {\n                                        \"items\": [\n                                            {\n                                                \"fieldRef\": {\n                                                    \"apiVersion\": \"v1\",\n                                                    \"fieldPath\": \"metadata.namespace\"\n                                                },\n                                                \"path\": \"namespace\"\n                                            }\n                                        ]\n                                    }\n                                }\n                            ]\n                        }\n                    }\n                ]\n            },\n            \"status\": {\n                \"conditions\": [\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:51Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"PodReadyToStartContainers\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:52Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"Initialized\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:52Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"Ready\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:52Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"ContainersReady\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:51Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"PodScheduled\"\n                    }\n                ],\n                \"containerStatuses\": [\n                    {\n                        \"containerID\": \"containerd://cec941aec210682c4ee241d1c41e78e678bb0c457f31b9d0f8dc785e82549d56\",\n                        \"image\": \"quay.io/frrouting/frr:10.4.1\",\n                        \"imageID\": \"quay.io/frrouting/frr@sha256:97a281a1473cae1f762ceab87cbcc53a2e102053877421e8b4606422aae45442\",\n                        \"lastState\": {},\n                        \"name\": \"node-a\",\n                        \"ready\": true,\n                        \"resources\": {},\n                        \"restartCount\": 0,\n                        \"started\": true,\n                        \"state\": {\n                            \"running\": {\n                                \"startedAt\": \"2026-10-15T15:44:52Z\"\n                            }\n                        },\n                        \"user\": {\n                            \"linux\": {\n                                \"gid\": 0,\n                                \"supplementalGroups\": [\n                                    0,\n                                    1,\n                                    2,\n                                    3,\n                                    4,\n                                    6,\n                                    10,\n                                    11,\n                                    20,\n                                    26,\n                                    27\n                                ],\n                                \"uid\": 0\n                            }\n                        },\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-9r4cs\",\n                                \"readOnly\": true,\n                                \"recursiveReadOnly\": \"Disabled\"\n                            }\n                        ]\n                    }\n                ],\n                \"hostIP\": \"172.18.0.2\",\n                \"hostIPs\": [\n                    {\n                        \"ip\": \"172.18.0.2\"\n                    }\n                ],\n                \"initContainerStatuses\": [\n                    {\n                        \"containerID\": \"containerd://18b94b02bbdd16aa121fd885def2197c0b15f261cb7fe0319a71d0597750b0a6\",\n                        \"image\": \"us-west1-docker.pkg.dev/kne-external/kne/init-wait:ga\",\n                        \"imageID\": \"us-west1-docker.pkg.dev/kne-external/kne/init-wait@sha256:89fef0fe0a5b9c868a586239e0ddc9f8064f078943b570f949d0f53dc7c74eaa\",\n                        \"lastState\": {},\n                        \"name\": \"init-node-a\",\n                        \"ready\": true,\n                        \"resources\": {},\n                        \"restartCount\": 0,\n                        \"started\": false,\n                        \"state\": {\n                            \"terminated\": {\n                                \"containerID\": \"containerd://18b94b02bbdd16aa121fd885def2197c0b15f261cb7fe0319a71d0597750b0a6\",\n                                \"exitCode\": 0,\n                                \"finishedAt\": \"2026-10-15T15:44:52Z\",\n                                \"reason\": \"Completed\",\n                                \"startedAt\": \"2026-10-15T15:44:52Z\"\n                            }\n                        },\n                        \"user\": {\n                            \"linux\": {\n                                \"gid\": 0,\n                                \"supplementalGroups\": [\n                                    0,\n                                    1,\n                                    2,\n                                    3,\n                                    4,\n                                    6,\n                                    10,\n                                    11,\n                                    20,\n                                    26,\n                                    27\n                                ],\n                                \"uid\": 0\n                            }\n                        },\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-9r4cs\",\n                                \"readOnly\": true,\n                                \"recursiveReadOnly\": \"Disabled\"\n                            }\n                        ]\n                    }\n                ],\n                \"observedGeneration\": 1,\n                \"phase\": \"Running\",\n                \"podIP\": \"10.244.0.122\",\n                \"podIPs\": [\n                    {\n                        \"ip\": \"10.244.0.122\"\n                    }\n                ],\n                \"qosClass\": \"BestEffort\",\n                \"resources\": {},\n                \"startTime\": \"2026-10-15T15:44:51Z\"\n            }\n        },\n        {\n            \"apiVersion\": \"v1\",\n            \"kind\": \"Pod\",\n            \"metadata\": {\n                \"creationTimestamp\": \"2026-10-15T15:44:51Z\",\n                \"generation\": 1,\n                \"labels\": {\n                    \"app\": \"node-b\",\n                    \"topo\": \"p34-r2-observer-kne\"\n                },\n                \"name\": \"node-b\",\n                \"namespace\": \"p34-r2-observer-kne\",\n                \"resourceVersion\": \"1856591\",\n                \"uid\": \"a264df44-accf-493d-a5c6-7e22cd99ba46\"\n            },\n            \"spec\": {\n                \"affinity\": {\n                    \"podAntiAffinity\": {\n                        \"preferredDuringSchedulingIgnoredDuringExecution\": [\n                            {\n                                \"podAffinityTerm\": {\n                                    \"labelSelector\": {\n                                        \"matchExpressions\": [\n                                            {\n                                                \"key\": \"topo\",\n                                                \"operator\": \"In\",\n                                                \"values\": [\n                                                    \"p34-r2-observer-kne\"\n                                                ]\n                                            }\n                                        ]\n                                    },\n                                    \"topologyKey\": \"kubernetes.io/hostname\"\n                                },\n                                \"weight\": 100\n                            }\n                        ]\n                    }\n                },\n                \"containers\": [\n                    {\n                        \"command\": [\n                            \"/sbin/tini\",\n                            \"--\",\n                            \"/usr/lib/frr/docker-start\"\n                        ],\n                        \"image\": \"quay.io/frrouting/frr:10.4.1\",\n                        \"imagePullPolicy\": \"IfNotPresent\",\n                        \"name\": \"node-b\",\n                        \"resources\": {},\n                        \"securityContext\": {\n                            \"privileged\": true\n                        },\n                        \"terminationMessagePath\": \"/dev/termination-log\",\n                        \"terminationMessagePolicy\": \"File\",\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-zd2xq\",\n                                \"readOnly\": true\n                            }\n                        ]\n                    }\n                ],\n                \"dnsPolicy\": \"ClusterFirst\",\n                \"enableServiceLinks\": true,\n                \"initContainers\": [\n                    {\n                        \"args\": [\n                            \"2\",\n                            \"0\"\n                        ],\n                        \"image\": \"us-west1-docker.pkg.dev/kne-external/kne/init-wait:ga\",\n                        \"imagePullPolicy\": \"IfNotPresent\",\n                        \"name\": \"init-node-b\",\n                        \"resources\": {},\n                        \"terminationMessagePath\": \"/dev/termination-log\",\n                        \"terminationMessagePolicy\": \"File\",\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-zd2xq\",\n                                \"readOnly\": true\n                            }\n                        ]\n                    }\n                ],\n                \"nodeName\": \"p34kne-control-plane\",\n                \"preemptionPolicy\": \"PreemptLowerPriority\",\n                \"priority\": 0,\n                \"restartPolicy\": \"Always\",\n                \"schedulerName\": \"default-scheduler\",\n                \"securityContext\": {},\n                \"serviceAccount\": \"default\",\n                \"serviceAccountName\": \"default\",\n                \"terminationGracePeriodSeconds\": 0,\n                \"tolerations\": [\n                    {\n                        \"effect\": \"NoExecute\",\n                        \"key\": \"node.kubernetes.io/not-ready\",\n                        \"operator\": \"Exists\",\n                        \"tolerationSeconds\": 300\n                    },\n                    {\n                        \"effect\": \"NoExecute\",\n                        \"key\": \"node.kubernetes.io/unreachable\",\n                        \"operator\": \"Exists\",\n                        \"tolerationSeconds\": 300\n                    }\n                ],\n                \"volumes\": [\n                    {\n                        \"name\": \"kube-api-access-zd2xq\",\n                        \"projected\": {\n                            \"defaultMode\": 420,\n                            \"sources\": [\n                                {\n                                    \"serviceAccountToken\": {\n                                        \"expirationSeconds\": 3607,\n                                        \"path\": \"token\"\n                                    }\n                                },\n                                {\n                                    \"configMap\": {\n                                        \"items\": [\n                                            {\n                                                \"key\": \"ca.crt\",\n                                                \"path\": \"ca.crt\"\n                                            }\n                                        ],\n                                        \"name\": \"kube-root-ca.crt\"\n                                    }\n                                },\n                                {\n                                    \"downwardAPI\": {\n                                        \"items\": [\n                                            {\n                                                \"fieldRef\": {\n                                                    \"apiVersion\": \"v1\",\n                                                    \"fieldPath\": \"metadata.namespace\"\n                                                },\n                                                \"path\": \"namespace\"\n                                            }\n                                        ]\n                                    }\n                                }\n                            ]\n                        }\n                    }\n                ]\n            },\n            \"status\": {\n                \"conditions\": [\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:51Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"PodReadyToStartContainers\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:52Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"Initialized\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:52Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"Ready\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:52Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"ContainersReady\"\n                    },\n                    {\n                        \"lastProbeTime\": null,\n                        \"lastTransitionTime\": \"2026-10-15T15:44:51Z\",\n                        \"observedGeneration\": 1,\n                        \"status\": \"True\",\n                        \"type\": \"PodScheduled\"\n                    }\n                ],\n                \"containerStatuses\": [\n                    {\n                        \"containerID\": \"containerd://2653f7541340a8a104998cf5cd9c739fdc584bf56861bd972b9e7a958a0a2151\",\n                        \"image\": \"quay.io/frrouting/frr:10.4.1\",\n                        \"imageID\": \"quay.io/frrouting/frr@sha256:97a281a1473cae1f762ceab87cbcc53a2e102053877421e8b4606422aae45442\",\n                        \"lastState\": {},\n                        \"name\": \"node-b\",\n                        \"ready\": true,\n                        \"resources\": {},\n                        \"restartCount\": 0,\n                        \"started\": true,\n                        \"state\": {\n                            \"running\": {\n                                \"startedAt\": \"2026-10-15T15:44:52Z\"\n                            }\n                        },\n                        \"user\": {\n                            \"linux\": {\n                                \"gid\": 0,\n                                \"supplementalGroups\": [\n                                    0,\n                                    1,\n                                    2,\n                                    3,\n                                    4,\n                                    6,\n                                    10,\n                                    11,\n                                    20,\n                                    26,\n                                    27\n                                ],\n                                \"uid\": 0\n                            }\n                        },\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-zd2xq\",\n                                \"readOnly\": true,\n                                \"recursiveReadOnly\": \"Disabled\"\n                            }\n                        ]\n                    }\n                ],\n                \"hostIP\": \"172.18.0.2\",\n                \"hostIPs\": [\n                    {\n                        \"ip\": \"172.18.0.2\"\n                    }\n                ],\n                \"initContainerStatuses\": [\n                    {\n                        \"containerID\": \"containerd://be2b901d4f5ecef24d6e4153211dae3323d5816a391c72585e8e907a38298176\",\n                        \"image\": \"us-west1-docker.pkg.dev/kne-external/kne/init-wait:ga\",\n                        \"imageID\": \"us-west1-docker.pkg.dev/kne-external/kne/init-wait@sha256:89fef0fe0a5b9c868a586239e0ddc9f8064f078943b570f949d0f53dc7c74eaa\",\n                        \"lastState\": {},\n                        \"name\": \"init-node-b\",\n                        \"ready\": true,\n                        \"resources\": {},\n                        \"restartCount\": 0,\n                        \"started\": false,\n                        \"state\": {\n                            \"terminated\": {\n                                \"containerID\": \"containerd://be2b901d4f5ecef24d6e4153211dae3323d5816a391c72585e8e907a38298176\",\n                                \"exitCode\": 0,\n                                \"finishedAt\": \"2026-10-15T15:44:52Z\",\n                                \"reason\": \"Completed\",\n                                \"startedAt\": \"2026-10-15T15:44:52Z\"\n                            }\n                        },\n                        \"user\": {\n                            \"linux\": {\n                                \"gid\": 0,\n                                \"supplementalGroups\": [\n                                    0,\n                                    1,\n                                    2,\n                                    3,\n                                    4,\n                                    6,\n                                    10,\n                                    11,\n                                    20,\n                                    26,\n                                    27\n                                ],\n                                \"uid\": 0\n                            }\n                        },\n                        \"volumeMounts\": [\n                            {\n                                \"mountPath\": \"/var/run/secrets/kubernetes.io/serviceaccount\",\n                                \"name\": \"kube-api-access-zd2xq\",\n                                \"readOnly\": true,\n                                \"recursiveReadOnly\": \"Disabled\"\n                            }\n                        ]\n                    }\n                ],\n                \"observedGeneration\": 1,\n                \"phase\": \"Running\",\n                \"podIP\": \"10.244.0.123\",\n                \"podIPs\": [\n                    {\n                        \"ip\": \"10.244.0.123\"\n                    }\n                ],\n                \"qosClass\": \"BestEffort\",\n                \"resources\": {},\n                \"startTime\": \"2026-10-15T15:44:51Z\"\n            }\n        }\n    ],\n    \"kind\": \"List\",\n    \"metadata\": {\n        \"resourceVersion\": \"\"\n    }\n}\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "order": [
+    "separate",
+    "batch"
+  ],
+  "ok": true,
+  "cleanup": {
+    "argv": [
+      "<redacted-lab-path>",
+      "delete",
+      "<redacted-lab-path>"
+    ],
+    "duration_ns": 5411056484,
+    "rc": 0,
+    "stdout": "",
+    "stderr": "I1015 15:45:04.662367 1372179 topo.go:187] Trying in-cluster configuration\nI1015 15:45:04.662666 1372179 topo.go:190] Falling back to kubeconfig: \"<redacted-lab-path>"\nI1015 15:45:04.665352 1372179 topo.go:549] Adding Link: node-a:eth1 node-b:eth1\nI1015 15:45:04.665378 1372179 topo.go:595] Adding Node: node-a:HOST\nI1015 15:45:04.665399 1372179 topo.go:595] Adding Node: node-b:HOST\nI1015 15:45:04.665522 1372179 topo.go:377] Topology:\nname: \"p34-r2-observer-kne\"\nnodes: {\n  name: \"node-a\"\n  config: {\n    command: \"/sbin/tini\"\n    command: \"--\"\n    command: \"/usr/lib/frr/docker-start\"\n    image: \"quay.io/frrouting/frr:10.4.1\"\n    entry_command: \"kubectl exec -it node-a -- sh\"\n    config_path: \"/etc\"\n    config_file: \"config\"\n  }\n  vendor: HOST\n  interfaces: {\n    key: \"eth1\"\n    value: {\n      int_name: \"eth1\"\n      peer_name: \"node-b\"\n      peer_int_name: \"eth1\"\n    }\n  }\n}\nnodes: {\n  name: \"node-b\"\n  config: {\n    command: \"/sbin/tini\"\n    command: \"--\"\n    command: \"/usr/lib/frr/docker-start\"\n    image: \"quay.io/frrouting/frr:10.4.1\"\n    entry_command: \"kubectl exec -it node-b -- sh\"\n    config_path: \"/etc\"\n    config_file: \"config\"\n  }\n  vendor: HOST\n  interfaces: {\n    key: \"eth1\"\n    value: {\n      int_name: \"eth1\"\n      peer_name: \"node-a\"\n      peer_int_name: \"eth1\"\n    }\n  }\n}\nlinks: {\n  a_node: \"node-a\"\n  a_int: \"eth1\"\n  z_node: \"node-b\"\n  z_int: \"eth1\"\n}\nI1015 15:45:04.682568 1372179 node.go:872] Deleting Resource for Pod:node-a\nI1015 15:45:04.786423 1372179 node.go:872] Deleting Resource for Pod:node-b\nI1015 15:45:04.836713 1372179 topo.go:419] Waiting for namespace \"p34-r2-observer-kne\" to be deleted\nI1015 15:45:10.056247 1372179 topo.go:452] Namespace \"p34-r2-observer-kne\" deleted\nLog files can be found in:\n    /tmp/kne.p34-lab.debian.log.INFO.20261015-154504.1372179\n",
+    "timeout": false
+  },
+  "after": {
+    "time_utc": "2026-10-15T15:45:10Z",
+    "load": "1.53 1.43 1.01 7/508 1372333\n",
+    "memory": "MemTotal:        4015988 kB\nMemFree:          882096 kB\nMemAvailable:    2103672 kB\nBuffers:           83456 kB\nCached:          1314504 kB\nSwapCached:            0 kB\nActive:           944012 kB\nInactive:        1846968 kB\nActive(anon):     391468 kB\nInactive(anon):  1053364 kB\nActive(file):     552544 kB\nInactive(file):   793604 kB\nUnevictable:         128 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               396 kB\nWriteback:             4 kB\nAnonPages:       1324100 kB\nMapped:           424528 kB\nShmem:             51912 kB\nKReclaimable:     160312 kB\nSlab:             242796 kB\nSReclaimable:     160312 kB\nSUnreclaim:        82484 kB\nKernelStack:        8208 kB\nPageTables:        10968 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     2007992 kB\nCommitted_AS:    4165344 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       20088 kB\nVmallocChunk:          0 kB\nPercpu:             5664 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1042432 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      175976 kB\nDirectMap2M:     4018176 kB\n",
+    "cpu": "cpu  6588810 1232 4437044 383870371 590578 0 4563643 168492 0 0\ncpu0 1647492 335 1112341 95967678 148362 0 2736302 42117 0 0\ncpu1 1647984 345 1110167 95970827 148095 0 1244136 42275 0 0\ncpu2 1646588 134 1108182 95968250 148014 0 390221 42140 0 0\ncpu3 1646744 416 1106353 95963615 146106 0 192983 41958 0 0\nintr 4966400952 44 9 0 0 565 0 0 0 0 0 0 0 3 0 0 995388 0 0 0 0 0 0 0 0 0 24145 0 2663550 512475 0 0 0 2663125 2659482 2657038 2665672 0 515756 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nctxt 8306313294\nbtime 1791076096\nprocesses 1372255\nprocs_running 4\nprocs_blocked 0\nsoftirq 925702359 0 142496706 11095 191908312 497741 0 484 463201779 40300 127545942\n"
+  }
+}

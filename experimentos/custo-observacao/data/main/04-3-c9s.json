@@ -1,0 +1,340 @@
+{
+  "block": 4,
+  "position": 3,
+  "flow": "c9s",
+  "before": {
+    "time_utc": "2026-10-15T15:36:48Z",
+    "load": "1.13 1.07 0.66 1/513 1319041\n",
+    "memory": "MemTotal:        4015988 kB\nMemFree:          849120 kB\nMemAvailable:    2091152 kB\nBuffers:           82152 kB\nCached:          1328020 kB\nSwapCached:            0 kB\nActive:           871512 kB\nInactive:        1925872 kB\nActive(anon):     322040 kB\nInactive(anon):  1108672 kB\nActive(file):     549472 kB\nInactive(file):   817200 kB\nUnevictable:         128 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               580 kB\nWriteback:             0 kB\nAnonPages:       1325984 kB\nMapped:           418536 kB\nShmem:             43600 kB\nKReclaimable:     160172 kB\nSlab:             242016 kB\nSReclaimable:     160172 kB\nSUnreclaim:        81844 kB\nKernelStack:        8256 kB\nPageTables:        11088 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     2007992 kB\nCommitted_AS:    4164192 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       20040 kB\nVmallocChunk:          0 kB\nPercpu:             5664 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1054720 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      175976 kB\nDirectMap2M:     4018176 kB\n",
+    "cpu": "cpu  6562296 1232 4422967 383716757 588950 0 4561753 168175 0 0\ncpu0 1641003 335 1108892 95929060 147948 0 2735369 42036 0 0\ncpu1 1641113 345 1106665 95932651 147697 0 1243659 42199 0 0\ncpu2 1640004 134 1104590 95929853 147619 0 389943 42061 0 0\ncpu3 1640176 416 1102819 95925191 145684 0 192780 41878 0 0\nintr 4960358225 44 9 0 0 565 0 0 0 0 0 0 0 3 0 0 994890 0 0 0 0 0 0 0 0 0 24047 0 2660363 511576 0 0 0 2649957 2646701 2644209 2653073 0 515346 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nctxt 8294174242\nbtime 1791076096\nprocesses 1318966\nprocs_running 1\nprocs_blocked 0\nsoftirq 924638350 0 142391583 10724 191632051 497492 0 483 462924211 40300 127141506\n"
+  },
+  "observations": [
+    {
+      "mode": "separate",
+      "duration_ns": 2499408107,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "vtysh -c 'show bgp ipv4 unicast summary json'"
+          ],
+          "duration_ns": 171812831,
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:04\",\n      \"peerUptimeMsec\":4000,\n      \"peerUptimeEstablishedEpoch\":1792078624,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "ip route get 10.34.91.2"
+          ],
+          "duration_ns": 162777534,
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "ping -I 10.34.91.1 -c 3 -W 2 10.34.91.2"
+          ],
+          "duration_ns": 2164790962,
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.109 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.106 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.106 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.106/0.107/0.109 ms\n",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:04\",\n      \"peerUptimeMsec\":4000,\n      \"peerUptimeEstablishedEpoch\":1792078624,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n"
+        },
+        {
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n"
+        },
+        {
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.109 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.106 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.106 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.106/0.107/0.109 ms\n"
+        }
+      ],
+      "contract_ok": true
+    },
+    {
+      "mode": "batch",
+      "duration_ns": 2193711756,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "printf '__P34_BEGIN_0__\\n'; vtysh -c 'show bgp ipv4 unicast summary json'; r=$?; printf '__P34_END_0_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_1__\\n'; ip route get 10.34.91.2; r=$?; printf '__P34_END_1_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_2__\\n'; ping -I 10.34.91.1 -c 3 -W 2 10.34.91.2; r=$?; printf '__P34_END_2_%s__\\n' \"$r\""
+          ],
+          "duration_ns": 2193698445,
+          "rc": 0,
+          "stdout": "__P34_BEGIN_0__\n{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:07\",\n      \"peerUptimeMsec\":7000,\n      \"peerUptimeEstablishedEpoch\":1792078624,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n__P34_END_0_0__\n__P34_BEGIN_1__\n10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n__P34_END_1_0__\n__P34_BEGIN_2__\nPING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.136 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.106 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.109 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.106/0.117/0.136 ms\n__P34_END_2_0__\n",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": "{\n  \"routerId\":\"10.34.91.1\",\n  \"as\":65001,\n  \"vrfId\":0,\n  \"vrfName\":\"default\",\n  \"tableVersion\":2,\n  \"ribCount\":3,\n  \"ribMemory\":384,\n  \"peerCount\":1,\n  \"peerMemory\":16904,\n  \"peers\":{\n    \"10.34.0.2\":{\n      \"hostname\":\"node-b\",\n      \"softwareVersion\":\"n/a\",\n      \"remoteAs\":65002,\n      \"localAs\":65001,\n      \"version\":4,\n      \"msgRcvd\":5,\n      \"msgSent\":5,\n      \"tableVersion\":2,\n      \"outq\":0,\n      \"inq\":0,\n      \"peerUptime\":\"00:00:07\",\n      \"peerUptimeMsec\":7000,\n      \"peerUptimeEstablishedEpoch\":1792078624,\n      \"pfxRcd\":1,\n      \"pfxSnt\":2,\n      \"state\":\"Established\",\n      \"peerState\":\"OK\",\n      \"connectionsEstablished\":1,\n      \"connectionsDropped\":0,\n      \"idType\":\"ipv4\"\n    }\n  },\n  \"failedPeers\":0,\n  \"displayedPeers\":1,\n  \"totalPeers\":1,\n  \"dynamicPeers\":0,\n  \"bestPath\":{\n    \"multiPathRelax\":\"false\"\n  }\n}\n"
+        },
+        {
+          "rc": 0,
+          "stdout": "10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \n"
+        },
+        {
+          "rc": 0,
+          "stdout": "PING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.136 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.106 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.109 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.106/0.117/0.136 ms\n"
+        }
+      ],
+      "contract_ok": true
+    }
+  ],
+  "controls": [
+    {
+      "mode": "separate",
+      "duration_ns": 511854160,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 164367240,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 181594957,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout": false
+        },
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "true"
+          ],
+          "duration_ns": 165867819,
+          "rc": 0,
+          "stdout": "",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        }
+      ]
+    },
+    {
+      "mode": "batch",
+      "duration_ns": 159720286,
+      "calls": [
+        {
+          "argv": [
+            "kubectl",
+            "-n",
+            "c9s",
+            "exec",
+            "deploy/p34-r2-observer-c9s-node-a",
+            "--",
+            "docker",
+            "exec",
+            "node-a",
+            "sh",
+            "-c",
+            "printf '__P34_BEGIN_0__\\n'; true; r=$?; printf '__P34_END_0_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_1__\\n'; true; r=$?; printf '__P34_END_1_%s__\\n' \"$r\"\nprintf '__P34_BEGIN_2__\\n'; true; r=$?; printf '__P34_END_2_%s__\\n' \"$r\""
+          ],
+          "duration_ns": 159705563,
+          "rc": 0,
+          "stdout": "__P34_BEGIN_0__\n__P34_END_0_0__\n__P34_BEGIN_1__\n__P34_END_1_0__\n__P34_BEGIN_2__\n__P34_END_2_0__\n",
+          "stderr": "",
+          "timeout": false
+        }
+      ],
+      "outputs": [
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        },
+        {
+          "rc": 0,
+          "stdout": ""
+        }
+      ]
+    }
+  ],
+  "deploy": {
+    "argv": [
+      "kubectl",
+      "-n",
+      "c9s",
+      "apply",
+      "-f",
+      "<redacted-lab-path>"
+    ],
+    "duration_ns": 81628756,
+    "rc": 0,
+    "stdout": "topology.clabernetes.containerlab.dev/p34-r2-observer-c9s created\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "configure": {
+    "argv": [
+      "bash",
+      "-c",
+      "set -euo pipefail\nrun() { local n=$1; shift; case \"$n\" in\na) kubectl -n c9s exec deploy/p34-r2-observer-c9s-node-a -- docker exec node-a \"$@\";;\nb) kubectl -n c9s exec deploy/p34-r2-observer-c9s-node-b -- docker exec node-b \"$@\";;\nesac; }\nsource <redacted-lab-path>"
+    ],
+    "duration_ns": 19807699169,
+    "rc": 0,
+    "stdout": "BGP router identifier 10.34.91.1, local AS number 65001 VRF default vrf-id 0\nBGP table version 2\nRIB entries 3, using 384 bytes of memory\nPeers 1, using 17 KiB of memory\n\nNeighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc\n10.34.0.2       4      65002         5         5        2    0    0 00:00:02            1        2 N/A\n\nTotal number of neighbors 1\n10.34.91.2 via 10.34.0.2 dev eth1 src 10.34.0.1 uid 0 \n    cache \nPING 10.34.91.2 (10.34.91.2) from 10.34.91.1: 56 data bytes\n64 bytes from 10.34.91.2: seq=0 ttl=64 time=0.187 ms\n64 bytes from 10.34.91.2: seq=1 ttl=64 time=0.112 ms\n64 bytes from 10.34.91.2: seq=2 ttl=64 time=0.100 ms\n\n--- 10.34.91.2 ping statistics ---\n3 packets transmitted, 3 packets received, 0% packet loss\nround-trip min/avg/max = 0.100/0.133/0.187 ms\nCONTRACT_OK\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "image": {
+    "argv": [
+      "kubectl",
+      "-n",
+      "c9s",
+      "exec",
+      "deploy/p34-r2-observer-c9s-node-a",
+      "--",
+      "docker",
+      "inspect",
+      "--format",
+      "{{.Image}}",
+      "node-a"
+    ],
+    "duration_ns": 128536190,
+    "rc": 0,
+    "stdout": "sha256:f8c6e1e9b0a442bb66bdd3d0cced76129a6dbff6cf510928969581c7b065ec12\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "order": [
+    "separate",
+    "batch"
+  ],
+  "ok": true,
+  "cleanup": {
+    "argv": [
+      "kubectl",
+      "-n",
+      "c9s",
+      "delete",
+      "topology",
+      "p34-r2-observer-c9s",
+      "--wait=true",
+      "--timeout=120s"
+    ],
+    "duration_ns": 65201338,
+    "rc": 0,
+    "stdout": "topology.clabernetes.containerlab.dev \"p34-r2-observer-c9s\" deleted from c9s namespace\n",
+    "stderr": "",
+    "timeout": false
+  },
+  "after": {
+    "time_utc": "2026-10-15T15:37:13Z",
+    "load": "2.29 1.38 0.78 8/672 1322748\n",
+    "memory": "MemTotal:        4015988 kB\nMemFree:          247480 kB\nMemAvailable:    1906668 kB\nBuffers:           82332 kB\nCached:          1743788 kB\nSwapCached:            0 kB\nActive:          1078200 kB\nInactive:        2340564 kB\nActive(anon):     527776 kB\nInactive(anon):  1108672 kB\nActive(file):     550424 kB\nInactive(file):  1231892 kB\nUnevictable:         152 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:               912 kB\nWriteback:             0 kB\nAnonPages:       1520436 kB\nMapped:           578120 kB\nShmem:             43928 kB\nKReclaimable:     163200 kB\nSlab:             246476 kB\nSReclaimable:     163200 kB\nSUnreclaim:        83276 kB\nKernelStack:       10816 kB\nPageTables:        14604 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     2007992 kB\nCommitted_AS:    5566440 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       22768 kB\nVmallocChunk:          0 kB\nPercpu:             5664 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1107968 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      175976 kB\nDirectMap2M:     4018176 kB\n",
+    "cpu": "cpu  6564720 1232 4424105 383722937 589094 0 4561851 168195 0 0\ncpu0 1641617 335 1109177 95930586 147985 0 2735411 42041 0 0\ncpu1 1641733 345 1106938 95934198 147734 0 1243678 42203 0 0\ncpu2 1640581 134 1104888 95931418 147650 0 389970 42066 0 0\ncpu3 1640787 416 1103100 95926732 145723 0 192791 41883 0 0\nintr 4960821810 44 9 0 0 565 0 0 0 0 0 0 0 3 0 0 994914 0 0 0 0 0 0 0 0 0 24047 0 2660537 511640 0 0 0 2650779 2647924 2645197 2654257 0 515360 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nctxt 8295185823\nbtime 1791076096\nprocesses 1322673\nprocs_running 9\nprocs_blocked 0\nsoftirq 924702663 0 142397635 10730 191651639 497504 0 483 462940326 40300 127164046\n"
+  }
+}

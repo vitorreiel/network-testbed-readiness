@@ -1,0 +1,98 @@
+[
+  {
+    "argv": [
+      "sudo",
+      "docker",
+      "ps",
+      "-a",
+      "--format",
+      "{{.Names}}"
+    ],
+    "rc": 0,
+    "stdout": "p34kne-control-plane\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "sudo",
+      "-u",
+      "debian",
+      "kubectl",
+      "get",
+      "ns",
+      "-o",
+      "name"
+    ],
+    "rc": 0,
+    "stdout": "namespace/c9s\nnamespace/default\nnamespace/kube-node-lease\nnamespace/kube-public\nnamespace/kube-system\nnamespace/local-path-storage\nnamespace/meshnet\nnamespace/metallb-system\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "sudo",
+      "-u",
+      "debian",
+      "kubectl",
+      "get",
+      "topology",
+      "-n",
+      "c9s",
+      "-o",
+      "name"
+    ],
+    "rc": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "sudo",
+      "-u",
+      "debian",
+      "kubectl",
+      "get",
+      "pods",
+      "-n",
+      "c9s",
+      "-o",
+      "name"
+    ],
+    "rc": 0,
+    "stdout": "pod/clabernetes-manager-7b9df57795-4qnzn\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "sudo",
+      "docker",
+      "exec",
+      "p34kne-control-plane",
+      "ctr",
+      "-n",
+      "k8s.io",
+      "content",
+      "get",
+      "sha256:97a281a1473cae1f762ceab87cbcc53a2e102053877421e8b4606422aae45442"
+    ],
+    "rc": 0,
+    "stdout": "{\n   \"mediaType\": \"application/vnd.docker.distribution.manifest.list.v2+json\",\n   \"schemaVersion\": 2,\n   \"manifests\": [\n      {\n         \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n         \"digest\": \"sha256:f1dd8182ca8ebd76421378702b95d1553fd7285d63db170640eefeb6f989c9dd\",\n         \"size\": 1780,\n         \"platform\": {\n            \"architecture\": \"amd64\",\n            \"os\": \"linux\"\n         }\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n         \"digest\": \"sha256:d574e2837ff3256147814c9c502200624266caeb47b7c421c43c48559444c832\",\n         \"size\": 1780,\n         \"platform\": {\n            \"architecture\": \"arm64\",\n            \"os\": \"linux\"\n         }\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n         \"digest\": \"sha256:e72adcf4fea51b7b12522914c25ebaf3969c277bed62b142885385e775001004\",\n         \"size\": 1780,\n         \"platform\": {\n            \"architecture\": \"ppc64le\",\n            \"os\": \"linux\"\n         }\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n         \"digest\": \"sha256:8441357208a6bae282a6c7bb9feb8fc78aea3a4525f2392e4a27c0ec43effbdb\",\n         \"size\": 1780,\n         \"platform\": {\n            \"architecture\": \"s390x\",\n            \"os\": \"linux\"\n         }\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n         \"digest\": \"sha256:754c5571dafe5c8a5f022b010ec88f98d2a5537e1717a6925a4626b8e324b957\",\n         \"size\": 1780,\n         \"platform\": {\n            \"architecture\": \"arm\",\n            \"os\": \"linux\",\n            \"variant\": \"v7\"\n         }\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n         \"digest\": \"sha256:efded0a5832cb7dd0bff66165f5f769e67f6a0b568d637db14287a03385beeee\",\n         \"size\": 1780,\n         \"platform\": {\n            \"architecture\": \"arm\",\n            \"os\": \"linux\",\n            \"variant\": \"v6\"\n         }\n      }\n   ]\n}",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "sudo",
+      "docker",
+      "exec",
+      "p34kne-control-plane",
+      "ctr",
+      "-n",
+      "k8s.io",
+      "content",
+      "get",
+      "sha256:f1dd8182ca8ebd76421378702b95d1553fd7285d63db170640eefeb6f989c9dd"
+    ],
+    "rc": 0,
+    "stdout": "{\n   \"mediaType\": \"application/vnd.docker.distribution.manifest.v2+json\",\n   \"schemaVersion\": 2,\n   \"config\": {\n      \"mediaType\": \"application/vnd.docker.container.image.v1+json\",\n      \"digest\": \"sha256:f8c6e1e9b0a442bb66bdd3d0cced76129a6dbff6cf510928969581c7b065ec12\",\n      \"size\": 2794\n   },\n   \"layers\": [\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:01d036902a3ca86e8793073c8094cba44d83a38953a489ac0641f3de017fe2d2\",\n         \"size\": 3620477\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:a33d76483a56bf7bd1c73d29c8b577b888909fb1014454fe254a823fec745713\",\n         \"size\": 119\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:b688c57d6b2f5fd67e509305e6bd027b0a95469068de2532cab00be1d045640a\",\n         \"size\": 33648510\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:93f681c7368f89a4fdfcbb3104b19bf5c3580e952e2233c499927d35b0c7bafb\",\n         \"size\": 53936827\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1\",\n         \"size\": 32\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:27244126d1813ccadea53fb71a2ca5f2b12f0e136f7cd72c6bd72af681b8eb7d\",\n         \"size\": 1901\n      },\n      {\n         \"mediaType\": \"application/vnd.docker.image.rootfs.diff.tar.gzip\",\n         \"digest\": \"sha256:35f1cac9d0eeaf3885f10fbaf7c5ddebab84795f4325c10c8504375f76babfcf\",\n         \"size\": 341\n      }\n   ]\n}",
+    "stderr": ""
+  }
+]

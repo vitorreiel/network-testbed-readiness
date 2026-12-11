@@ -1,0 +1,47 @@
+[
+  {
+    "argv": [
+      "sudo",
+      "docker",
+      "ps",
+      "-a",
+      "--format",
+      "{{.Names}}"
+    ],
+    "duration_ns": 144023319,
+    "rc": 0,
+    "stdout": "p34kne-control-plane\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "kubectl",
+      "get",
+      "ns",
+      "-o",
+      "name"
+    ],
+    "duration_ns": 63879357,
+    "rc": 0,
+    "stdout": "namespace/c9s\nnamespace/default\nnamespace/kube-node-lease\nnamespace/kube-public\nnamespace/kube-system\nnamespace/local-path-storage\nnamespace/meshnet\nnamespace/metallb-system\n",
+    "stderr": "",
+    "timeout": false
+  },
+  {
+    "argv": [
+      "kubectl",
+      "get",
+      "topology",
+      "-n",
+      "c9s",
+      "-o",
+      "name"
+    ],
+    "duration_ns": 62908628,
+    "rc": 0,
+    "stdout": "",
+    "stderr": "",
+    "timeout": false
+  }
+]
